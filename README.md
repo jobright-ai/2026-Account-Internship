@@ -57,9 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Synerga Partners](synergapartners.com)** | **[Finance & Accounting Intern](https://jobright.ai/jobs/info/6b0cd680ab74e9fc7aef1ee3?utm_campaign=1052&utm_source=git)** | Chicago, IL, United States | Hybrid | Nov 29 |
 | **[Kiewit](http://www.kiewit.com)** | **[Finance Analyst Intern - Central District (Summer 2027)](https://jobright.ai/jobs/info/6ae5ca2feab1f967309821de?utm_campaign=1052&utm_source=git)** | Lone Tree, CO, United States | On Site | Nov 29 |
-| **[Kroll](http://www.kroll.com)** | **[Intern, Real Estate Advisory](https://jobright.ai/jobs/info/6a9b2a722cdc5958f53eb1d8?utm_campaign=1052&utm_source=git)** | Boston, MA, United States | On Site | Nov 29 |
+| **[Kroll](http://www.kroll.com)** | **[Intern, Real Estate Advisory](https://jobright.ai/jobs/info/6a9b28d090a313642c658d32?utm_campaign=1052&utm_source=git)** | Boston, MA, United States | On Site | Nov 29 |
 | **[Kiewit](http://www.kiewit.com)** | **[Finance Analyst Intern - Central District (Summer 2027)](https://jobright.ai/jobs/info/6ad3b37e810010ec72f5c80e?utm_campaign=1052&utm_source=git)** | San Ygnacio, TX, United States | On Site | Nov 29 |
 | **[Mass. Electric Construction Co.](http://www.masselec.com/)** | **[Mass Electric Industrial - Finance Analyst Intern](https://jobright.ai/jobs/info/6a9a627a90a313642c655663?utm_campaign=1052&utm_source=git)** | Boise, ID, United States | On Site | Nov 29 |
 | ↳ | **[Mass Electric Industrial - Finance Analyst Intern](https://jobright.ai/jobs/info/6a9a8cdae6c97d4b970afaf1?utm_campaign=1052&utm_source=git)** | Mount Pleasant, WI, United States | On Site | Nov 29 |
@@ -99,7 +98,7 @@ For a complete list, click the following sortable link below:
 | **[Spectrum](https://www.spectrum.com)** | **[2027 Summer Intern: Associate Billing Solutions Analyst (Customer Operations)](https://jobright.ai/jobs/info/6ad48f9cebd52f378af8df0a?utm_campaign=1052&utm_source=git)** | Maryland Heights, MO, United States | On Site | Nov 29 |
 | **[Plante Moran](http://www.plantemoran.com)** | **[2027 Winter Healthcare Reimbursement Senior Care Intern](https://jobright.ai/jobs/info/6aef03a60fe787d00ed1955f?utm_campaign=1052&utm_source=git)** | Columbus, OH, United States | Hybrid | Nov 29 |
 | ↳ | **[2027 Winter Healthcare Reimbursement Senior Care Intern](https://jobright.ai/jobs/info/6a06d4c833c2ed3770bc9758?utm_campaign=1052&utm_source=git)** | Cleveland, US | Hybrid | Nov 29 |
-| **[Lockton](https://global.lockton.com)** | **[Summer 2027 Accounting Operations Internship](https://jobright.ai/jobs/info/6ab6f83b81e327c4bf20209d?utm_campaign=1052&utm_source=git)** | Overland Park, KS, United States | On Site | Nov 29 |
+| **[Lockton](https://global.lockton.com)** | **[Summer 2027 Accounting Operations Internship](https://jobright.ai/jobs/info/6ab6f7ebd7fde2c08ec8a54b?utm_campaign=1052&utm_source=git)** | Overland Park, KS, United States | On Site | Nov 29 |
 | **[TikTok](https://www.tiktok.com)** | **[Payroll Tax Project Intern(HROP)- 2026 Start](https://jobright.ai/jobs/info/6a994f2e90a313642c64fd66?utm_campaign=1052&utm_source=git)** | San Jose, CA, United States | On Site | Nov 29 |
 | **[TruStage](https://www.trustage.com/ventures)** | **[Fixed Income Intern (hybrid)](https://jobright.ai/jobs/info/6ab5e5f6c6fe0dec811a3a4a?utm_campaign=1052&utm_source=git)** | Madison, WI, United States | Hybrid | Nov 29 |
 | **[Susquehanna International Group](https://www.sig.com)** | **[Quantitative Systematic Trading Internship - PhD: Summer 2027](https://jobright.ai/jobs/info/6aeeedc3676e3f91d326a0c8?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Nov 29 |
@@ -140,8 +139,8 @@ For a complete list, click the following sortable link below:
 | **[Rabobank](http://www.rabobank.com)** | **[Financial Analyst Intern](https://jobright.ai/jobs/info/6a99fc51040e5c3d0759a159?utm_campaign=1052&utm_source=git)** | Twin Falls, ID, United States | Hybrid | Nov 28 |
 | **[Core Specialty Insurance Holdings, Inc.](https://corespecialty.com/)** | **[Excess Casualty Intern - Summer 2027](https://jobright.ai/jobs/info/6a99d586551435518ebf1756?utm_campaign=1052&utm_source=git)** | Atlanta, GA, United States | On Site | Nov 28 |
 | **[Mass. Electric Construction Co.](http://www.masselec.com/)** | **[Mass Electric Industrial - Finance Analyst Intern](https://jobright.ai/jobs/info/6a9a7ee0fe45b8490f603ca1?utm_campaign=1052&utm_source=git)** | McHenry, IL, United States | On Site | Nov 28 |
-| **[Vialto](https://vialtopartners.com/)** | **[Global Mobility Tax - Winter Intern- Stamford](https://jobright.ai/jobs/info/6ab2a5418254c44790e5641f?utm_campaign=1052&utm_source=git)** | Stamford, CT, United States | Hybrid | Nov 28 |
-| ↳ | **[Vialto Private Tax - Winter Intern- Chicago](https://jobright.ai/jobs/info/6ab2f08c1508734c1530cb40?utm_campaign=1052&utm_source=git)** | Chicago, IL, United States | Hybrid | Nov 28 |
+| **[Vialto](https://vialtopartners.com/)** | **[Vialto Private Tax - Winter Intern- Chicago](https://jobright.ai/jobs/info/6ab2f08c1508734c1530cb40?utm_campaign=1052&utm_source=git)** | Chicago, IL, United States | Hybrid | Nov 28 |
+| ↳ | **[Global Mobility Tax - Winter Intern- Stamford](https://jobright.ai/jobs/info/6ab2a5418254c44790e5641f?utm_campaign=1052&utm_source=git)** | Stamford, CT, United States | Hybrid | Nov 28 |
 | **[Voya Financial](https://www.voya.com/)** | **[Summer Intern – Renewable Energy Infrastructure Debt](https://jobright.ai/jobs/info/6aedfd49e0c9de7b05f88800?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Nov 28 |
 | **[PHINIA](https://phinia.com)** | **[Financial Systems Intern - Year Round](https://jobright.ai/jobs/info/6ad0e71f18608b6f36f7fc04?utm_campaign=1052&utm_source=git)** | Auburn Hills, MI, United States | Hybrid | Nov 28 |
 | **[Mass. Electric Construction Co.](http://www.masselec.com/)** | **[Mass Electric Industrial - Finance Analyst Intern](https://jobright.ai/jobs/info/6a9a8666e6c97d4b970afa1a?utm_campaign=1052&utm_source=git)** | Irvine, CA, United States | On Site | Nov 28 |
@@ -157,4 +156,5 @@ For a complete list, click the following sortable link below:
 | **[NextDecade](https://www.next-decade.com/)** | **[Intern, Finance & Investor Relations](https://jobright.ai/jobs/info/6ad1704ea4f99fef819446c2?utm_campaign=1052&utm_source=git)** | Houston, TX, United States | On Site | Nov 28 |
 | **[Parkland Corporation](https://www.parkland.ca/)** | **[Retail Pricing and Analytics Intern – May 2027 (4-Month Term)](https://jobright.ai/jobs/info/6aedf24b5c81f621d310fa39?utm_campaign=1052&utm_source=git)** | Calgary, AB, Canada | On Site | Nov 28 |
 | **[Minth North America, Inc.](http://www.minthgroup.com/en/)** | **[Finance Intern](https://jobright.ai/jobs/info/6af231358cbcfef4a59da223?utm_campaign=1052&utm_source=git)** | Lewisburg, Tennessee, United States | On Site | Nov 28 |
+| ↳ | **[Finance Intern](https://jobright.ai/jobs/info/6ae8944d061d6d7ff3d7b087?utm_campaign=1052&utm_source=git)** | Lewisburg, TN, United States | On Site | Nov 28 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

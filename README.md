@@ -57,8 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Petco](http://petco.com)** | **[Intern, Accounting – Inventory Accounting ](https://jobright.ai/jobs/info/6ab6e20381e327c4bf201ae0?utm_campaign=1052&utm_source=git)** | United States | On Site | Nov 30 |
-| ↳ | **[Intern, Accounting – Inventory Accounting](https://jobright.ai/jobs/info/6ab6dd8281e327c4bf201938?utm_campaign=1052&utm_source=git)** | San Antonio, TX, United States | On Site | Nov 30 |
+| **[Spectrum](https://www.spectrum.com)** | **[2027 Summer Intern: Associate Billing Assurance Analyst​ (Customer Operations)](https://jobright.ai/jobs/info/6a99d731040e5c3d07599393?utm_campaign=1052&utm_source=git)** | Maryland Heights, MO, United States | On Site | Nov 30 |
+| **[Petco](http://petco.com)** | **[Intern, Accounting – Inventory Accounting](https://jobright.ai/jobs/info/6ab6dd8281e327c4bf201938?utm_campaign=1052&utm_source=git)** | San Antonio, TX, United States | On Site | Nov 30 |
+| ↳ | **[Intern, Accounting – Inventory Accounting ](https://jobright.ai/jobs/info/6ab6e20381e327c4bf201ae0?utm_campaign=1052&utm_source=git)** | United States | On Site | Nov 30 |
 | **[OneMain Financial](http://www.onemainfinancial.com)** | **[Accounting Intern](https://jobright.ai/jobs/info/6abd3dcad9621c5b2838ad87?utm_campaign=1052&utm_source=git)** | Irving, TX, United States | On Site | Nov 30 |
 | ↳ | **[Accounting Intern](https://jobright.ai/jobs/info/6ab6b42cd85922de20ce64e0?utm_campaign=1052&utm_source=git)** | Irving, TX, United States | On Site | Nov 30 |
 | **[Crowe](https://www.crowe.com)** | **[Audit Intern Summer 2027](https://jobright.ai/jobs/info/6a7e01bf0cd4a0703257d106?utm_campaign=1052&utm_source=git)** | Chicago, IL, United States | On Site | Nov 30 |
@@ -70,7 +71,7 @@ For a complete list, click the following sortable link below:
 | **[New York State Office of Mental Health](https://omh.ny.gov)** | **[Internal Audit and Control Internship - Hourly - Albany](https://jobright.ai/jobs/info/6afef7741c42ea8f6b9fc0ed?utm_campaign=1052&utm_source=git)** | Albany, NY, United States | On Site | Nov 29 |
 | **[Kiewit](http://www.kiewit.com)** | **[Finance Analyst Intern - Central District (Summer 2027)](https://jobright.ai/jobs/info/6ae5ca2feab1f967309821de?utm_campaign=1052&utm_source=git)** | Lone Tree, CO, United States | On Site | Nov 29 |
 | **[Kroll](http://www.kroll.com)** | **[Intern, Real Estate Advisory](https://jobright.ai/jobs/info/6aef77760fe787d00ed1b6d2?utm_campaign=1052&utm_source=git)** | Boston, MA, United States | On Site | Nov 29 |
-| ↳ | **[Intern, Real Estate Advisory](https://jobright.ai/jobs/info/6a9b2a722cdc5958f53eb1d8?utm_campaign=1052&utm_source=git)** | Boston, MA, United States | On Site | Nov 29 |
+| ↳ | **[Intern, Real Estate Advisory](https://jobright.ai/jobs/info/6a9b1fea1388387060596b6c?utm_campaign=1052&utm_source=git)** | Boston, MA, United States | On Site | Nov 29 |
 | **[Kiewit](http://www.kiewit.com)** | **[Finance Analyst Intern - Central District (Summer 2027)](https://jobright.ai/jobs/info/6ad3b37e810010ec72f5c80e?utm_campaign=1052&utm_source=git)** | San Ygnacio, TX, United States | On Site | Nov 29 |
 | **[Mass. Electric Construction Co.](http://www.masselec.com/)** | **[Mass Electric Industrial - Finance Analyst Intern](https://jobright.ai/jobs/info/6a9a627a90a313642c655663?utm_campaign=1052&utm_source=git)** | Boise, ID, United States | On Site | Nov 29 |
 | ↳ | **[Mass Electric Industrial - Finance Analyst Intern](https://jobright.ai/jobs/info/6a9a8cdae6c97d4b970afaf1?utm_campaign=1052&utm_source=git)** | Mount Pleasant, WI, United States | On Site | Nov 29 |
@@ -102,12 +103,12 @@ For a complete list, click the following sortable link below:
 | **[MSIG](https://www.msigusa.com/)** | **[Underwriting Internship (Financial Lines)](https://jobright.ai/jobs/info/6ad289bff04335fc70ed6141?utm_campaign=1052&utm_source=git)** | Chicago, IL, United States | Hybrid | Nov 29 |
 | **[SPX Technologies](http://www.spx.com)** | **[Procurement Analytics Intern Job Details / our team](https://jobright.ai/jobs/info/6b0bad7e4f5bb7ef3fe17803?utm_campaign=1052&utm_source=git)** | Elk Grove Village, IL, United States | On Site | Nov 29 |
 | **[Westinghouse Electric Company](http://www.westinghousenuclear.com)** | **[Summer Intern - Global Financial Controls](https://jobright.ai/jobs/info/6af8220c86a9b19681af7b3a?utm_campaign=1052&utm_source=git)** | Cranberry Township, PA, United States | Remote | Nov 29 |
-| **[Plante Moran](http://www.plantemoran.com)** | **[2028 Tax Solutions Group Intern](https://jobright.ai/jobs/info/6a9076b37c32860d14cf98b6?utm_campaign=1052&utm_source=git)** | Chicago, Illinois, United States | Hybrid | Nov 29 |
-| ↳ | **[2027 Tax Solutions Group Intern](https://jobright.ai/jobs/info/6a52e509d007ee02d95f97f1?utm_campaign=1052&utm_source=git)** | Chicago, Illinois, United States | Hybrid | Nov 29 |
+| **[Plante Moran](http://www.plantemoran.com)** | **[2027 Tax Solutions Group Intern](https://jobright.ai/jobs/info/6a52e509d007ee02d95f97f1?utm_campaign=1052&utm_source=git)** | Chicago, Illinois, United States | Hybrid | Nov 29 |
+| ↳ | **[2028 Tax Solutions Group Intern](https://jobright.ai/jobs/info/6a9076b37c32860d14cf98b6?utm_campaign=1052&utm_source=git)** | Chicago, Illinois, United States | Hybrid | Nov 29 |
 | ↳ | **[2028 International Tax Services Intern](https://jobright.ai/jobs/info/6a8c47a11d96e6541c8bfd9d?utm_campaign=1052&utm_source=git)** | Chicago, Illinois, United States | On Site | Nov 29 |
 | ↳ | **[2027 National Tax Office - Emerging Tax and Tax Controversy Intern](https://jobright.ai/jobs/info/6a9b087690a313642c6583fa?utm_campaign=1052&utm_source=git)** | Southfield, MI, United States | Hybrid | Nov 29 |
-| ↳ | **[2028 Audit or Tax Intern](https://jobright.ai/jobs/info/6ad297d125289a0b3bf57d84?utm_campaign=1052&utm_source=git)** | Southfield, Michigan, United States | Hybrid | Nov 29 |
 | ↳ | **[2027 Audit or Tax Intern](https://jobright.ai/jobs/info/6a513c56bf63b66c7997a114?utm_campaign=1052&utm_source=git)** | Chicago, Illinois, United States | Hybrid | Nov 29 |
+| ↳ | **[2028 Audit or Tax Intern](https://jobright.ai/jobs/info/6ad297d125289a0b3bf57d84?utm_campaign=1052&utm_source=git)** | Southfield, Michigan, United States | Hybrid | Nov 29 |
 | ↳ | **[2027 Audit or Tax Japanese Business Services Intern](https://jobright.ai/jobs/info/6a909b0bd96ad228f1262306?utm_campaign=1052&utm_source=git)** | Chicago, Illinois, United States | On Site | Nov 29 |
 | **[Spectrum](https://www.spectrum.com)** | **[2027 Summer Intern: Associate Billing Solutions Analyst (Customer Operations)](https://jobright.ai/jobs/info/6ad48f9cebd52f378af8df0a?utm_campaign=1052&utm_source=git)** | Maryland Heights, MO, United States | On Site | Nov 29 |
 | **[Plante Moran](http://www.plantemoran.com)** | **[2027 Winter Healthcare Reimbursement Senior Care Intern](https://jobright.ai/jobs/info/6aef03a60fe787d00ed1955f?utm_campaign=1052&utm_source=git)** | Columbus, OH, United States | Hybrid | Nov 29 |
@@ -144,8 +145,8 @@ For a complete list, click the following sortable link below:
 | **[Ascension](https://healthcare.ascension.org)** | **[Actuarial Intern](https://jobright.ai/jobs/info/6b07503a6c5083822fdc8b38?utm_campaign=1052&utm_source=git)** | Saint Louis, MO, United States | Remote | Nov 28 |
 | ↳ | **[Actuarial Intern](https://jobright.ai/jobs/info/6b070fdab624dcc57de76fe3?utm_campaign=1052&utm_source=git)** | St. Louis, MO, United States | Remote | Nov 28 |
 | **[Vialto](https://vialtopartners.com/)** | **[Global Mobility Tax - Winter Intern- Atlanta](https://jobright.ai/jobs/info/6ab2a52578c69ff506c3f7d3?utm_campaign=1052&utm_source=git)** | Atlanta, GA, United States | Hybrid | Nov 28 |
-| **[CCK Strategies](http://www.cckcpa.com)** | **[Audit & Assurance Intern - Summer 2028](https://jobright.ai/jobs/info/6ab41ffc0e0ae54eeea46cbf?utm_campaign=1052&utm_source=git)** | Frisco, TX, United States | On Site | Nov 28 |
-| ↳ | **[Audit & Assurance Intern - Summer 2028](https://jobright.ai/jobs/info/6ab41ffb7bd0813713315e7f?utm_campaign=1052&utm_source=git)** | Tulsa, OK, United States | On Site | Nov 28 |
+| **[CCK Strategies](http://www.cckcpa.com)** | **[Audit & Assurance Intern - Summer 2028](https://jobright.ai/jobs/info/6ab41ffb7bd0813713315e7f?utm_campaign=1052&utm_source=git)** | Tulsa, OK, United States | On Site | Nov 28 |
+| ↳ | **[Audit & Assurance Intern - Summer 2028](https://jobright.ai/jobs/info/6ab41ffc0e0ae54eeea46cbf?utm_campaign=1052&utm_source=git)** | Frisco, TX, United States | On Site | Nov 28 |
 | **[Mauldin & Jenkins](http://mjcpa.com)** | **[Accounting Intern - Raleigh, NC](https://jobright.ai/jobs/info/6a643862979290281c705a92?utm_campaign=1052&utm_source=git)** | Raleigh, NC, United States | On Site | Nov 28 |
 | **[UPS](http://www.ups.com)** | **[Internal Audit Summer 2027 Internship](https://jobright.ai/jobs/info/6ad640043dc655658d8e3a1d?utm_campaign=1052&utm_source=git)** | Atlanta, GA, United States | On Site | Nov 28 |
 | **[AmTrust Financial Services, Inc.](https://amtrustfinancial.com/)** | **[Actuarial Internship - Summer 2027](https://jobright.ai/jobs/info/6af73a22c7349029d70935a1?utm_campaign=1052&utm_source=git)** | Southington, CT, United States | On Site | Nov 28 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Mass. Electric Construction Co.](http://www.masselec.com/)** | **[Mass Electric Industrial - Finance Analyst Intern](https://jobright.ai/jobs/info/6a9a7ee0fe45b8490f603ca1?utm_campaign=1052&utm_source=git)** | McHenry, IL, United States | On Site | Nov 28 |
 | **[Vialto](https://vialtopartners.com/)** | **[Vialto Private Tax - Winter Intern- Chicago](https://jobright.ai/jobs/info/6ab2f08c1508734c1530cb40?utm_campaign=1052&utm_source=git)** | Chicago, IL, United States | Hybrid | Nov 28 |
 | ↳ | **[Global Mobility Tax - Winter Intern- Stamford](https://jobright.ai/jobs/info/6ab2a5418254c44790e5641f?utm_campaign=1052&utm_source=git)** | Stamford, CT, United States | Hybrid | Nov 28 |
-| **[Voya Financial](https://www.voya.com/)** | **[Summer Intern – Renewable Energy Infrastructure Debt](https://jobright.ai/jobs/info/6aedfd49e0c9de7b05f88800?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Nov 28 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

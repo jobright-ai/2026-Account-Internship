@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Northwell Health](https://www.northwell.edu/)** | **[Investment Office Internship](https://jobright.ai/jobs/info/6b0e56cc9239b387cae19271?utm_campaign=1052&utm_source=git)** | New Hyde Park, NY, United States | Hybrid | Nov 30 |
+| **[American Modern Insurance Group](https://www.amig.com/)** | **[Actuarial Intern Job Details / Munich Re Careers](https://jobright.ai/jobs/info/6b0e516700902d857e8afb67?utm_campaign=1052&utm_source=git)** | Amelia, OH, United States | Hybrid | Nov 30 |
 | **[Gridvanta PowerTech](gridvantapowertech.com)** | **[Transfer Pricing Intern](https://jobright.ai/jobs/info/6b0e37e3720d56dc147fb118?utm_campaign=1052&utm_source=git)** | Dayton, OH, United States | Hybrid | Nov 30 |
 | **[Synerga Partners](synergapartners.com)** | **[Finance Intern.](https://jobright.ai/jobs/info/6b0e2d354029c9324c3de120?utm_campaign=1052&utm_source=git)** | San Fernando, CA, United States | On Site | Nov 30 |
 | **[Turner Construction Company](http://www.turnerconstruction.com)** | **[Intern - Operational Finance-Winter 2026](https://jobright.ai/jobs/info/6b0e2c431bb34b853024565e?utm_campaign=1052&utm_source=git)** | Nashville, TN, United States | On Site | Nov 30 |
@@ -69,7 +71,7 @@ For a complete list, click the following sortable link below:
 | **[Hunt Military Communities](https://www.huntmilitarycommunities.com/)** | **[Tax Intern](https://jobright.ai/jobs/info/6b0e19113b4fc075c775cb64?utm_campaign=1052&utm_source=git)** | El Paso, TX, United States | On Site | Nov 30 |
 | **[Packsize](https://packsize.de)** | **[Revenue Accounting Intern - Salt Lake City, UT](https://jobright.ai/jobs/info/6b0e1788c5b0bc482624135b?utm_campaign=1052&utm_source=git)** | Salt Lake City, UT, United States | On Site | Nov 30 |
 | ↳ | **[Accounts Receivable and Treasury Intern - Salt Lake City, UT](https://jobright.ai/jobs/info/6b0e17440b5cbee9a01eccce?utm_campaign=1052&utm_source=git)** | Salt Lake City, UT, United States | On Site | Nov 30 |
-| **[Ares Management](https://www.ares.com/)** | **[2028 Summer Intern](https://jobright.ai/jobs/info/6b0dfc6a621caf01dbda07c2?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Nov 30 |
+| **[Ares Management](https://www.ares.com/)** | **[2028 Summer Intern](https://jobright.ai/jobs/info/6b0e0e624ecd54c2a7ecd4b2?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Nov 30 |
 | **[Carr, Riggs & Ingram](https://www.cricpa.com/)** | **[Audit Intern - Summer 2027 (Tifton, GA)](https://jobright.ai/jobs/info/6b0e1365f91499900ee5c04c?utm_campaign=1052&utm_source=git)** | Tifton, GA, United States | On Site | Nov 30 |
 | ↳ | **[Audit Intern - Spring 2027 (Tifton, GA)](https://jobright.ai/jobs/info/6b0e1354621caf01dbda0f4d?utm_campaign=1052&utm_source=git)** | Tifton, GA, United States | On Site | Nov 30 |
 | **[Enterprise Mobility](https://www.enterprisemobility.com/)** | **[Summer Accounting Intern](https://jobright.ai/jobs/info/6ad657e152aa6152bb6942a7?utm_campaign=1052&utm_source=git)** | Rockville, MD, United States | On Site | Nov 30 |
@@ -77,13 +79,14 @@ For a complete list, click the following sortable link below:
 | **[Weaver](http://www.weaver.com)** | **[Audit Intern - Spring 2027 - Midland, TX](https://jobright.ai/jobs/info/6b0deea7f91499900ee5af45?utm_campaign=1052&utm_source=git)** | Midland, TX, United States | On Site | Nov 30 |
 | **[Tactile Medical](https://tactilemedical.com)** | **[Finance Intern](https://jobright.ai/jobs/info/6b0e064b2899ca384738c840?utm_campaign=1052&utm_source=git)** | Minneapolis, MN, United States | Hybrid | Nov 30 |
 | **[BDO USA](https://www.bdo.com/)** | **[Tax Intern, Core Tax Services - Summer 2027 (Orlando)](https://jobright.ai/jobs/info/6b0dd3a54ecd54c2a7ecb262?utm_campaign=1052&utm_source=git)** | Orlando, FL, United States | On Site | Nov 30 |
+| **[Echo Electric](https://echoelectric.com)** | **[Summer Intern - Finance](https://jobright.ai/jobs/info/6b0e51b79239b387cae18ec5?utm_campaign=1052&utm_source=git)** | Houston, TX, United States | On Site | Nov 30 |
 | **[Kroll](http://www.kroll.com)** | **[Junior Intern, Mergers & Acquisitions](https://jobright.ai/jobs/info/6b0d92ecc5b0bc482623c76e?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Nov 30 |
 | ↳ | **[Junior Intern, Mergers & Acquisitions](https://jobright.ai/jobs/info/6b0d92d1621caf01dbd9c4cd?utm_campaign=1052&utm_source=git)** | Chicago, IL, United States | On Site | Nov 30 |
 | **[Mariner](http://www.marinerwealthadvisors.com)** | **[Speciality Tax Associate, Intern](https://jobright.ai/jobs/info/6b0deb6639539c788e6dd72a?utm_campaign=1052&utm_source=git)** | Sioux Falls, SD, United States | Hybrid | Nov 30 |
 | **[Kroll](http://www.kroll.com)** | **[Intern, Valuation Services](https://jobright.ai/jobs/info/6aa37d026b9ea4538f928c3f?utm_campaign=1052&utm_source=git)** | Seattle, WA, United States | On Site | Nov 30 |
 | ↳ | **[Intern, Valuation Services](https://jobright.ai/jobs/info/6b0d99a7c5b0bc482623c974?utm_campaign=1052&utm_source=git)** | Boston, MA, United States | On Site | Nov 30 |
+| ↳ | **[Intern, Real Estate Advisory](https://jobright.ai/jobs/info/6a9b2a722cdc5958f53eb1d8?utm_campaign=1052&utm_source=git)** | Boston, MA, United States | On Site | Nov 30 |
 | ↳ | **[Intern, Real Estate Advisory](https://jobright.ai/jobs/info/6b0db67df91499900ee58b60?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Nov 30 |
-| ↳ | **[Intern, Real Estate Advisory](https://jobright.ai/jobs/info/6a9b28d090a313642c658d32?utm_campaign=1052&utm_source=git)** | Boston, MA, United States | On Site | Nov 30 |
 | **[General Atlantic](http://www.generalatlantic.com)** | **[2027 Summer Analyst, Class of 2028, Wavebreak](https://jobright.ai/jobs/info/6b0de841f91499900ee5ab98?utm_campaign=1052&utm_source=git)** | New York, New York, United States | On Site | Nov 30 |
 | **[BAE Systems](http://www.baesystems.com)** | **[NonTechnical Intern 3](https://jobright.ai/jobs/info/6b0e09374ecd54c2a7ecd347?utm_campaign=1052&utm_source=git)** | Fort Wayne, IN, United States | Hybrid | Nov 30 |
 | **[State of Wisconsin Investment Board](http://www.swib.state.wi.us)** | **[Investment Risk Analyst Intern](https://jobright.ai/jobs/info/6ac0ee7d8ff3fb9b3bc7cc72?utm_campaign=1052&utm_source=git)** | Madison, Wisconsin, United States | On Site | Nov 30 |
@@ -98,8 +101,8 @@ For a complete list, click the following sortable link below:
 | **[West Shore Home](http://westshorehome.com)** | **[Finance Intern](https://jobright.ai/jobs/info/6b0df34dc5b0bc482624027b?utm_campaign=1052&utm_source=git)** | Mechanicsburg, PA, United States | On Site | Nov 30 |
 | **[Dairy Farmers of America](https://www.dfamilk.com/)** | **[Summer 2027 Risk Management Intern](https://jobright.ai/jobs/info/6b0db888621caf01dbd9dd10?utm_campaign=1052&utm_source=git)** | Kansas City, KS, United States | On Site | Nov 30 |
 | **[West Shore Home](http://westshorehome.com)** | **[Accounting Intern](https://jobright.ai/jobs/info/6b0df35639539c788e6ddad5?utm_campaign=1052&utm_source=git)** | Mechanicsburg, PA, United States | On Site | Nov 30 |
-| ↳ | **[Internal Audit Intern](https://jobright.ai/jobs/info/6b0df3444ecd54c2a7ecc743?utm_campaign=1052&utm_source=git)** | Mechanicsburg, PA, United States | On Site | Nov 30 |
 | ↳ | **[Consumer Finance Intern](https://jobright.ai/jobs/info/6b0df378c5b0bc48262402a3?utm_campaign=1052&utm_source=git)** | Mechanicsburg, PA, United States | On Site | Nov 30 |
+| ↳ | **[Internal Audit Intern](https://jobright.ai/jobs/info/6b0df3444ecd54c2a7ecc743?utm_campaign=1052&utm_source=git)** | Mechanicsburg, PA, United States | On Site | Nov 30 |
 | **[Lightpath](https://lightpathfiber.com/)** | **[Intern - Credit & Collections](https://jobright.ai/jobs/info/6afb6eaabe8589f0b74bdbcb?utm_campaign=1052&utm_source=git)** | Wakefield, Massachusetts, United States | On Site | Nov 30 |
 | ↳ | **[Intern - Finance Operations](https://jobright.ai/jobs/info/6afb6eaeb2e06df25797429d?utm_campaign=1052&utm_source=git)** | Golden, CO, United States | On Site | Nov 30 |
 | ↳ | **[Intern - Credit & Collections](https://jobright.ai/jobs/info/6afb6df806c0aac84dd95923?utm_campaign=1052&utm_source=git)** | Wakefield, Massachusetts, United States | On Site | Nov 30 |
@@ -116,7 +119,7 @@ For a complete list, click the following sortable link below:
 | **[Guarantee Trust Life Insurance Company](https://www.gtlic.com/)** | **[Actuarial Intern](https://jobright.ai/jobs/info/6b0de104c5b0bc482623f8b1?utm_campaign=1052&utm_source=git)** | Glenview, IL, United States | On Site | Nov 30 |
 | ↳ | **[Actuarial Intern](https://jobright.ai/jobs/info/6b0de1b439539c788e6dd0ef?utm_campaign=1052&utm_source=git)** | Glenview, Illinois, United States | On Site | Nov 30 |
 | **[Signet Jewelers](http://www.signetjewelers.com)** | **[IT Analyst Intern- SAP Incentive Management (Akron/Hybrid)](https://jobright.ai/jobs/info/6b0dea2939539c788e6dd6a1?utm_campaign=1052&utm_source=git)** | Akron, OH, United States | Hybrid | Nov 30 |
-| **[MS Transverse](https://transverseinsurance.com)** | **[Actuarial Intern](https://jobright.ai/jobs/info/6aa8ab2083a6750b1adf967a?utm_campaign=1052&utm_source=git)** | Warren, NJ, United States | Hybrid | Nov 30 |
+| **[MS Transverse](https://transverseinsurance.com)** | **[Actuarial Intern](https://jobright.ai/jobs/info/6ae82d0aa2a252e2194257a6?utm_campaign=1052&utm_source=git)** | Warren, NJ, United States | Hybrid | Nov 30 |
 | ↳ | **[Underwriting Intern](https://jobright.ai/jobs/info/6ae82d0a6c51033758f3ece7?utm_campaign=1052&utm_source=git)** | Warren, NJ, United States | Hybrid | Nov 30 |
 | **[Annex Wealth Management](https://annexwealth.com/)** | **[Intern - Seasonal Tax Prep (Jan - April, 15-20 hrs/week)](https://jobright.ai/jobs/info/6b0d9e3539539c788e6da32f?utm_campaign=1052&utm_source=git)** | Brookfield, WI, United States | On Site | Nov 30 |
 | **[Wipfli](http://www.wipfli.com)** | **[Audit Internship- Summer 2026](https://jobright.ai/jobs/info/6b0dec132899ca384738ba07?utm_campaign=1052&utm_source=git)** | Milwaukee, WI, United States | On Site | Nov 30 |
@@ -140,8 +143,8 @@ For a complete list, click the following sortable link below:
 | **[Meijer](https://www.meijer.com/)** | **[Indirect Procurement Intern- Summer 2027](https://jobright.ai/jobs/info/6b0da74cf91499900ee5824c?utm_campaign=1052&utm_source=git)** | Grand Rapids, MI, United States | Hybrid | Nov 30 |
 | **[Kittle Property Group](https://kittleproperties.com)** | **[Accounting Intern - Fall/Winter 2026/2027](https://jobright.ai/jobs/info/6b0dbd7d4ecd54c2a7eca5ae?utm_campaign=1052&utm_source=git)** | Indianapolis, IN, United States | On Site | Nov 30 |
 | **[American National Bank of Texas](https://www.anbtx.com/)** | **[Credit Analyst Intern](https://jobright.ai/jobs/info/6b0da6d92899ca3847388cae?utm_campaign=1052&utm_source=git)** | Dallas, TX, United States | On Site | Nov 30 |
-| **[Frazier & Deeter](https://www.frazierdeeter.com/)** | **[Campus 2028 Spring Tax Intern](https://jobright.ai/jobs/info/6a8f66fa0bd89e205d246b24?utm_campaign=1052&utm_source=git)** | Atlanta, GA, United States | On Site | Nov 30 |
-| ↳ | **[Campus 2027 Spring Tax Intern](https://jobright.ai/jobs/info/6b0456bf566251ad7b860f7d?utm_campaign=1052&utm_source=git)** | Huntsville, AL, United States | On Site | Nov 30 |
+| **[Frazier & Deeter](https://www.frazierdeeter.com/)** | **[Campus 2027 Spring Tax Intern](https://jobright.ai/jobs/info/6b0456bf566251ad7b860f7d?utm_campaign=1052&utm_source=git)** | Huntsville, AL, United States | On Site | Nov 30 |
+| ↳ | **[Campus 2028 Spring Tax Intern](https://jobright.ai/jobs/info/6a8f66fa0bd89e205d246b24?utm_campaign=1052&utm_source=git)** | Atlanta, GA, United States | On Site | Nov 30 |
 | **[Zynga](http://www.zynga.com)** | **[Yield Analyst Intern](https://jobright.ai/jobs/info/6b0dba78621caf01dbd9de15?utm_campaign=1052&utm_source=git)** | San Mateo, CA, United States | On Site | Nov 30 |
 | **[84 Lumber](http://www.84lumber.com/)** | **[Cost Forecasting Intern](https://jobright.ai/jobs/info/6b072584fbcb892eea5e0bb9?utm_campaign=1052&utm_source=git)** | Eighty Four, PA, United States | On Site | Nov 30 |
 | **[Continental](https://www.continental.com)** | **[2027 Internship - Finance & Controlling (Hoosier Racing Tire)](https://jobright.ai/jobs/info/6afb18ef7d1820d918c264dd?utm_campaign=1052&utm_source=git)** | Plymouth, IN, United States | On Site | Nov 30 |
@@ -154,7 +157,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Intern, Assurance and Accounting](https://jobright.ai/jobs/info/6ad78c0b54bbabbab06ff6bb?utm_campaign=1052&utm_source=git)** | Sault Ste. Marie, ON, Canada | On Site | Nov 30 |
 | ↳ | **[Co-op Accountant (January-April 2027)](https://jobright.ai/jobs/info/6aa963303387a3d9b67d4d5d?utm_campaign=1052&utm_source=git)** | Port Hope, Ontario, Canada | On Site | Nov 30 |
 | **[S&T Bank](https://www.stbank.com/)** | **[Intern- Audit](https://jobright.ai/jobs/info/6b0d937e621caf01dbd9c50e?utm_campaign=1052&utm_source=git)** | United States | On Site | Nov 30 |
-| **[MNP](http://www.mnp.ca)** | **[Co-op Accountant, Assurance and Accounting (Winter 2027)](https://jobright.ai/jobs/info/6ad663ebe4b94611ab83e322?utm_campaign=1052&utm_source=git)** | Stratford, Prince Edward Island, Canada | On Site | Nov 30 |
-| ↳ | **[Accountant, Tax Co-op (May 2027)](https://jobright.ai/jobs/info/6aa3b5e34233a2201a2b30bd?utm_campaign=1052&utm_source=git)** | Waterloo, ON, Canada | On Site | Nov 30 |
-| **[Prime Finance](https://www.primefinance.com)** | **[Intern, Real Estate Investments (Bridge Lending), Summer 2027](https://jobright.ai/jobs/info/6b0da9d4621caf01dbd9d333?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Nov 30 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

@@ -57,13 +57,15 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Lincoln International](http://www.lincolninternational.com)** | **[2028 Summer Analyst Intern / M&A](https://jobright.ai/jobs/info/6ae9ef4432411b3e5a2e2e76?utm_campaign=1052&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 02 |
 | **[Stratagem One](stratagemone.com)** | **[Finance  & Accounting Intern](https://jobright.ai/jobs/info/6b0fe8c20e58d1ef57a3e80b?utm_campaign=1052&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 02 |
-| **[PathQuest](https://www.linkedin.com/company/88472978)** | **[Remote : Accounting Intern](https://jobright.ai/jobs/info/6b0fd21a2359c0f0a54e74c4?utm_campaign=1052&utm_source=git)** | San Francisco, CA, United States | Remote | Dec 02 |
+| **[Trane Technologies](https://www.tranetechnologies.com)** | **[Accounting Internship](https://jobright.ai/jobs/info/6ad7e24954bbabbab07036f3?utm_campaign=1052&utm_source=git)** | La Crosse, WI, United States | Hybrid | Dec 02 |
 | **[WD](https://www.westerndigital.com)** | **[Summer 2027 Intern - Financial Analyst - Undergraduate & MBA](https://jobright.ai/jobs/info/6aa0998bea127c37946981a2?utm_campaign=1052&utm_source=git)** | San Jose, CA, United States | On Site | Dec 01 |
 | **[General Atomics](http://www.ga.com)** | **[Intern - Accounting](https://jobright.ai/jobs/info/6b0fb55e4b9d4901f11d635d?utm_campaign=1052&utm_source=git)** | Poway, CA, United States | On Site | Dec 01 |
-| **[MasTec Clean Energy & Infrastructure](http://mastec.com)** | **[Accounts Payable Intern](https://jobright.ai/jobs/info/6b0f3212f9455b0083abfb2c?utm_campaign=1052&utm_source=git)** | Fargo, ND, United States | On Site | Dec 01 |
-| ↳ | **[Accounts Payable Intern](https://jobright.ai/jobs/info/6b0f320fe67c242f7793f683?utm_campaign=1052&utm_source=git)** | Clinton, IN, United States | On Site | Dec 01 |
+| **[MasTec Clean Energy & Infrastructure](http://mastec.com)** | **[Accounts Payable Intern](https://jobright.ai/jobs/info/6b0f320fe67c242f7793f683?utm_campaign=1052&utm_source=git)** | Clinton, IN, United States | On Site | Dec 01 |
+| ↳ | **[Accounts Payable Intern](https://jobright.ai/jobs/info/6b0f3212f9455b0083abfb2c?utm_campaign=1052&utm_source=git)** | Fargo, ND, United States | On Site | Dec 01 |
 | **[Baylor Scott & White Health](https://www.bswhealth.com/)** | **[Intern - Healthcare Finance](https://jobright.ai/jobs/info/6b0ee4f7bfbd3c7230fb41b2?utm_campaign=1052&utm_source=git)** | Dallas, TX, United States | On Site | Dec 01 |
+| **[Parker Hannifin](http://www.parker.com)** | **[Accounting Intern Program- Summer 2027-FSC](https://jobright.ai/jobs/info/6b0f32e5e67c242f7793f764?utm_campaign=1052&utm_source=git)** | Otsego, MI, United States | On Site | Dec 01 |
 | **[General Atomics](http://www.ga.com)** | **[Intern - Undergraduate (business)](https://jobright.ai/jobs/info/6b0f5909f9455b0083ac1505?utm_campaign=1052&utm_source=git)** | Poway, CA, United States | On Site | Dec 01 |
 | **[Inspire](https://inspirebrands.com)** | **[Internal Audit Intern- Summer 2027](https://jobright.ai/jobs/info/6ae11a6b67c31ab3489a0936?utm_campaign=1052&utm_source=git)** | Atlanta, Georgia, United States | On Site | Dec 01 |
 | **[BioMed Realty](http://www.biomedrealty.com)** | **[Internship - Finance (Graduate)](https://jobright.ai/jobs/info/6afb930706c0aac84dd97318?utm_campaign=1052&utm_source=git)** | San Diego, CA, United States | On Site | Dec 01 |
@@ -96,8 +98,8 @@ For a complete list, click the following sortable link below:
 | **[Progress Rail, A Caterpillar Company](http://www.progressrail.com/)** | **[Intern II, Student Support](https://jobright.ai/jobs/info/6b0f0fc79494bbeafd9aff76?utm_campaign=1052&utm_source=git)** | Albertville, AL, United States | On Site | Dec 01 |
 | **[American Electric Power](http://aep.com)** | **[Finance & Structuring Intern- Summer 2027](https://jobright.ai/jobs/info/6b0f617831395938f8c40a88?utm_campaign=1052&utm_source=git)** | Columbus, OH, United States | On Site | Dec 01 |
 | **[Parker Hannifin](http://www.parker.com)** | **[Intern Finance &amp; Accounting](https://jobright.ai/jobs/info/6b0f32811878ab7c820338a3?utm_campaign=1052&utm_source=git)** | Oxnard, CA, United States | On Site | Dec 01 |
-| **[Wanzek Construction, Inc., a MasTec Company](http://www.wanzek.com/)** | **[Accounts Payable Intern](https://jobright.ai/jobs/info/6b0f2fc6e67c242f7793f435?utm_campaign=1052&utm_source=git)** | Clinton, IN, United States | On Site | Dec 01 |
-| ↳ | **[Accounts Payable Intern](https://jobright.ai/jobs/info/6b0f2fb53537ca63765f4fb7?utm_campaign=1052&utm_source=git)** | Fargo, ND, United States | On Site | Dec 01 |
+| **[Wanzek Construction, Inc., a MasTec Company](http://www.wanzek.com/)** | **[Accounts Payable Intern](https://jobright.ai/jobs/info/6b0f2fb53537ca63765f4fb7?utm_campaign=1052&utm_source=git)** | Fargo, ND, United States | On Site | Dec 01 |
+| ↳ | **[Accounts Payable Intern](https://jobright.ai/jobs/info/6b0f2fc6e67c242f7793f435?utm_campaign=1052&utm_source=git)** | Clinton, IN, United States | On Site | Dec 01 |
 | **[Highline Warren](https://highlinewarren.com)** | **[Pricing Intern](https://jobright.ai/jobs/info/6b0ef44ab92357529f91f491?utm_campaign=1052&utm_source=git)** | Lisle, IL, United States | On Site | Dec 01 |
 | ↳ | **[Accounting Intern](https://jobright.ai/jobs/info/6ae15d306679108488c4340c?utm_campaign=1052&utm_source=git)** | Memphis, TN, United States | Hybrid | Dec 01 |
 | ↳ | **[Corporate FP&A Intern](https://jobright.ai/jobs/info/6ae15d2e05a39c3e2c7124d9?utm_campaign=1052&utm_source=git)** | Memphis, TN, United States | Hybrid | Dec 01 |
@@ -107,9 +109,9 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Summer Intern - Commercial Banking - Charlotte (Southpark)](https://jobright.ai/jobs/info/6b0f0cb78da39f9dd1b95619?utm_campaign=1052&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 01 |
 | ↳ | **[Summer Intern - Credit Review Assistant](https://jobright.ai/jobs/info/6b0f06feb92357529f9201b4?utm_campaign=1052&utm_source=git)** | Suffolk, Virginia, United States | On Site | Dec 01 |
 | ↳ | **[Summer Intern - Commercial Banking - Portsmouth](https://jobright.ai/jobs/info/6b0f0ccc7e6652edfa94e2ac?utm_campaign=1052&utm_source=git)** | Portsmouth, VA, United States | On Site | Dec 01 |
-| ↳ | **[Summer Intern - Commercial Banking -Greenville,SC](https://jobright.ai/jobs/info/6b0f0cd69494bbeafd9afd16?utm_campaign=1052&utm_source=git)** | Greenville, SC, United States | On Site | Dec 01 |
 | ↳ | **[Summer Intern - Credit Review Assistant](https://jobright.ai/jobs/info/6b0f0ce78da39f9dd1b95661?utm_campaign=1052&utm_source=git)** | Suffolk, Virginia, United States | On Site | Dec 01 |
 | ↳ | **[Summer Intern - Retail Branches (Teller) -Suffolk/Western Tidewater Region to include Windsor, Smithfield, Lakeside, Hillpoint and Courtland](https://jobright.ai/jobs/info/6b0f3809f9455b0083ac00ad?utm_campaign=1052&utm_source=git)** | Smithfield, VA, United States | On Site | Dec 01 |
+| ↳ | **[Summer Intern - Commercial Banking -Greenville,SC](https://jobright.ai/jobs/info/6b0f0cd69494bbeafd9afd16?utm_campaign=1052&utm_source=git)** | Greenville, SC, United States | On Site | Dec 01 |
 | **[Hershey Entertainment & Resorts Company](http://www.HersheyEntertainmentandResorts.com)** | **[Operations Accounting Intern](https://jobright.ai/jobs/info/6b0f49abe67c242f77940650?utm_campaign=1052&utm_source=git)** | Hershey, PA, United States | On Site | Dec 01 |
 | **[IDEAL Industries](http://www.idealindustries.com)** | **[INTERN](https://jobright.ai/jobs/info/6b0f4912e67c242f7794061f?utm_campaign=1052&utm_source=git)** | Sycamore, IL, United States | Hybrid | Dec 01 |
 | **[Taylor Corporation](https://taylor.taylor.com)** | **[Accounting Intern](https://jobright.ai/jobs/info/6b0f346f31395938f8c3f037?utm_campaign=1052&utm_source=git)** | North Mankato, MN, United States | Remote | Dec 01 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Transwestern](https://transwestern.com)** | **[Investments Summer Intern](https://jobright.ai/jobs/info/6b0f12709494bbeafd9b014b?utm_campaign=1052&utm_source=git)** | Dallas, TX, United States | On Site | Dec 01 |
 | **[South Jersey Industries](https://www.sjindustries.com)** | **[Procurement Intern](https://jobright.ai/jobs/info/6ababf057220f52e62ae8003?utm_campaign=1052&utm_source=git)** | Folsom, NJ, United States | Hybrid | Dec 01 |
 | **[Investment Company Institute](http://www.ici.org)** | **[Industry & Financial Analysis Research Intern Summer 2027](https://jobright.ai/jobs/info/6b0de095c5b0bc482623f84c?utm_campaign=1052&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 01 |
-| **[Ovation Healthcare](https://ovationhc.com/)** | **[Spend Management Intern](https://jobright.ai/jobs/info/6b0ef9b8b92357529f91f846?utm_campaign=1052&utm_source=git)** | Brentwood, TN, United States | On Site | Dec 01 |
-| **[Baird](http://www.rwbaird.com)** | **[Internship - Investment Banking Analyst, Chicago, IL and Milwaukee, WI (Summer 2028)](https://jobright.ai/jobs/info/6b0f15087e6652edfa94ea26?utm_campaign=1052&utm_source=git)** | Chicago, IL, United States | On Site | Dec 01 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

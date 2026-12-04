@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[PathQuest](https://www.linkedin.com/company/88472978)** | **[Finance Intern](https://jobright.ai/jobs/info/6b12812416fb26a9adf31634?utm_campaign=1052&utm_source=git)** | Columbus, OH, United States | On Site | Dec 04 |
 | **[American Industrial Transport - AITX](https://aitx.com/)** | **[Finance Internship](https://jobright.ai/jobs/info/6b126a3bd9699dd7c0d93785?utm_campaign=1052&utm_source=git)** | St. Charles, MO, United States | On Site | Dec 03 |
 | ↳ | **[Portfolio Management Intern](https://jobright.ai/jobs/info/6b126a2d59467c9f3c09b034?utm_campaign=1052&utm_source=git)** | Chicago, IL, United States | On Site | Dec 03 |
 | **[Moxell](https://www.linkedin.com/company/31184082)** | **[Finance Intern](https://jobright.ai/jobs/info/6b1264b916fb26a9adf30bcd?utm_campaign=1052&utm_source=git)** | Austin, TX, United States | On Site | Dec 03 |
@@ -100,8 +101,8 @@ For a complete list, click the following sortable link below:
 | **[Truist](https://www.truist.com)** | **[2027 Wholesale Summer Analyst Program: Client Coverage & Credit and Enterprise Payments (Return Intern)](https://jobright.ai/jobs/info/6b106fd29889c8801051a222?utm_campaign=1052&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 03 |
 | **[Clark Associates](http://clarkassociatesinc.biz)** | **[Procurement Operations Intern](https://jobright.ai/jobs/info/6b11d86959467c9f3c096e8d?utm_campaign=1052&utm_source=git)** | Lancaster, PA, United States | Hybrid | Dec 03 |
 | **[Motorola Solutions](http://www.motorolasolutions.com)** | **[Corporate Real Estate Intern (2027 Internship)](https://jobright.ai/jobs/info/6b11ccd52334ce8f253c27de?utm_campaign=1052&utm_source=git)** | Chicago, IL, United States | On Site | Dec 03 |
-| **[Bennett Thrasher](http://www.btcpa.net/)** | **[Tax Intern - Summer 2027](https://jobright.ai/jobs/info/6a8f1226309e5f224870a280?utm_campaign=1052&utm_source=git)** | Denver, CO, United States | On Site | Dec 03 |
-| ↳ | **[Tax Intern - Summer 2027](https://jobright.ai/jobs/info/6a8f2b46309e5f224870ab88?utm_campaign=1052&utm_source=git)** | Dallas, TX, United States | On Site | Dec 03 |
+| **[Bennett Thrasher](http://www.btcpa.net/)** | **[Tax Intern - Summer 2027](https://jobright.ai/jobs/info/6a8f2b46309e5f224870ab88?utm_campaign=1052&utm_source=git)** | Dallas, TX, United States | On Site | Dec 03 |
+| ↳ | **[Tax Intern - Summer 2027](https://jobright.ai/jobs/info/6a8f1226309e5f224870a280?utm_campaign=1052&utm_source=git)** | Denver, CO, United States | On Site | Dec 03 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Purchasing Intern](https://jobright.ai/jobs/info/6b11edd059467c9f3c097d62?utm_campaign=1052&utm_source=git)** | Wichita, KS, United States | On Site | Dec 03 |
 | **[Give and Go Prepared Foods](http://www.giveandgo.com/)** | **[Finance Intern](https://jobright.ai/jobs/info/6b11d19016fb26a9adf2c6ac?utm_campaign=1052&utm_source=git)** | Etobicoke, ON, Canada | On Site | Dec 03 |
 | **[HNTB](http://www.hntb.com/)** | **[Finance Intern - Winter 2026](https://jobright.ai/jobs/info/6b11cd001ea92104b5f85db4?utm_campaign=1052&utm_source=git)** | Rocky Hill, CT, United States | On Site | Dec 03 |
@@ -120,7 +121,6 @@ For a complete list, click the following sortable link below:
 | **[Newmark](https://www.nmrk.com)** | **[FMX – 2027 Summer Internship](https://jobright.ai/jobs/info/6b11d1fc59467c9f3c09688f?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 03 |
 | **[Valeo Financial Advisors LLC](http://www.valeofinancial.com/)** | **[Summer 2028: Buy-Side Investment Research Analyst Internship](https://jobright.ai/jobs/info/6b11d05fd9699dd7c0d8ee7a?utm_campaign=1052&utm_source=git)** | Carmel, IN, United States | On Site | Dec 03 |
 | **[Neal A. McGrath, AIF®, Wealth Advisor](https://aptuswealthplanning.com)** | **[Finance Intern](https://jobright.ai/jobs/info/6b11cc843e3468f6f3dbb475?utm_campaign=1052&utm_source=git)** | Hagerstown, MD, United States | On Site | Dec 03 |
-| **[BKM Capital Partners](http://www.bkmcp.com/)** | **[Investor Relations Data & Research Intern (Temporary, Part-Time)](https://jobright.ai/jobs/info/6b11e84359467c9f3c09790c?utm_campaign=1052&utm_source=git)** | Newport Beach, CA, United States | On Site | Dec 03 |
 | **[Ryan](http://ryan.com)** | **[Summer 2027 Intern, Sales and Use Tax](https://jobright.ai/jobs/info/6b11ca263e3468f6f3dbb1bb?utm_campaign=1052&utm_source=git)** | The Woodlands, TX, United States | On Site | Dec 03 |
 | **[AMH](https://www.amh.com)** | **[Accounts Payable Intern](https://jobright.ai/jobs/info/6af4ba399144106c56a20f8f?utm_campaign=1052&utm_source=git)** | Calabasas, CA, United States | On Site | Dec 03 |
 | ↳ | **[Asset Management Intern](https://jobright.ai/jobs/info/6af4f3a81b2c5dcbbcd65c1a?utm_campaign=1052&utm_source=git)** | Las Vegas, NV, United States | On Site | Dec 03 |
@@ -135,7 +135,7 @@ For a complete list, click the following sortable link below:
 | **[Vertex Pharmaceuticals](http://www.vrtx.com)** | **[Summer 2027 Intern, Tax Department](https://jobright.ai/jobs/info/6b11b0eda7230599b17db51e?utm_campaign=1052&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 03 |
 | **[SageSure](https://www.sagesure.com)** | **[Commercial Underwriting Intern](https://jobright.ai/jobs/info/6acd150ae7a1d9333210fe18?utm_campaign=1052&utm_source=git)** | Tampa, FL, United States | On Site | Dec 03 |
 | **[CLA (CliftonLarsonAllen)](http://www.claconnect.com)** | **[Internal Operations Intern - Winter 2027 - Central Illinois](https://jobright.ai/jobs/info/6ad9304054bbabbab070d9b8?utm_campaign=1052&utm_source=git)** | Bloomington, IL, United States | On Site | Dec 03 |
-| **[Ryan](http://ryan.com)** | **[Summer 2027 Intern, State Income/Franchise Tax](https://jobright.ai/jobs/info/6abc58d7bf15c0ae501385de?utm_campaign=1052&utm_source=git)** | Austin, Texas, United States | On Site | Dec 03 |
+| **[Ryan](http://ryan.com)** | **[Summer 2027 Intern, State Income/Franchise Tax](https://jobright.ai/jobs/info/6abc5054187b1378d873d963?utm_campaign=1052&utm_source=git)** | Austin, Texas, United States | On Site | Dec 03 |
 | ↳ | **[Summer 2027 Intern, State Income/Franchise Tax](https://jobright.ai/jobs/info/6abdaaf00e027c0f3b396ce6?utm_campaign=1052&utm_source=git)** | Sacramento, CA, United States | Hybrid | Dec 03 |
 | ↳ | **[Summer 2027 Intern, State Income/Franchise Tax](https://jobright.ai/jobs/info/6abdb5ac064da25272dfee59?utm_campaign=1052&utm_source=git)** | Sacramento, CA, United States | Hybrid | Dec 03 |
 | **[BRG](http://www.thinkbrg.com)** | **[Summer Economist- 2027](https://jobright.ai/jobs/info/6af4c5289144106c56a21466?utm_campaign=1052&utm_source=git)** | Washington, DC, United States | On Site | Dec 03 |
@@ -156,5 +156,5 @@ For a complete list, click the following sortable link below:
 | **[Coinbase](https://www.coinbase.com)** | **[Tax Operations Intern](https://jobright.ai/jobs/info/6aa0968c5b2d5633ef3bf8cb?utm_campaign=1052&utm_source=git)** | New York, NY, United States | Remote | Dec 03 |
 | **[Encore](https://www.encoreglobal.com/)** | **[Financial Planning & Analysis Intern - Summer 2027](https://jobright.ai/jobs/info/6af3cf0880020ca3a897924b?utm_campaign=1052&utm_source=git)** | Schiller Park, IL, United States | On Site | Dec 03 |
 | ↳ | **[Procurement Intern - Summer 2027](https://jobright.ai/jobs/info/6af3ceef10c7aed77861dfdb?utm_campaign=1052&utm_source=git)** | Schiller Park, IL, United States | On Site | Dec 03 |
-| **[McCain Foods](http://www.mccain.com)** | **[Finance Intern](https://jobright.ai/jobs/info/6af4c5f21b2c5dcbbcd6409e?utm_campaign=1052&utm_source=git)** | Florenceville-Bristol, NB, Canada | On Site | Dec 03 |
+| **[McCain Foods](http://www.mccain.com)** | **[Finance Intern](https://jobright.ai/jobs/info/6afb24c0484fef921e047efa?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 03 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

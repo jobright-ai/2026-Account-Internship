@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Wichita Public Schools - USD259](https://www.usd259.org)** | **[Co-op Student, Financial Services (Temporary Aide)](https://jobright.ai/jobs/info/6a530411d007ee02d95f9f71?utm_campaign=1052&utm_source=git)** | Wichita, Kansas, United States | On Site | Dec 11 |
 | **[Tiffany & Co.](http://www.tiffany.com)** | **[Internship - Global Financial Systems](https://jobright.ai/jobs/info/6b1ceb7e2e69ff207dfbd04b?utm_campaign=1052&utm_source=git)** | New Jersey, United States | On Site | Dec 11 |
 | ↳ | **[Internship - North America Accounting](https://jobright.ai/jobs/info/6b1ceb45ca2a1f46a59462b3?utm_campaign=1052&utm_source=git)** | Whippany, NJ, United States | On Site | Dec 11 |
 | ↳ | **[Internship - Consolidations](https://jobright.ai/jobs/info/6b1ceb4249b4975ff6be036f?utm_campaign=1052&utm_source=git)** | Whippany, NJ, United States | On Site | Dec 11 |
@@ -114,7 +115,7 @@ For a complete list, click the following sortable link below:
 | **[Novo Nordisk](https://www.novonordisk.com)** | **[Accounting Internship - 2027 Job Details / Mott MacDonald](https://jobright.ai/jobs/info/6b1c285bc556152b40920ce1?utm_campaign=1052&utm_source=git)** | Iselin, NJ, United States | Hybrid | Dec 11 |
 | **[Baker Group](http://thebakergroup.com)** | **[Intern - Accounting](https://jobright.ai/jobs/info/6ae5046afb2cd420ace5c116?utm_campaign=1052&utm_source=git)** | Ankeny, IA, United States | On Site | Dec 11 |
 | **[LifeStyles Healthcare](https://www.lifestylesglobal.com/)** | **[Finance Intern](https://jobright.ai/jobs/info/6b16f4cc846376c5e53c68f0?utm_campaign=1052&utm_source=git)** | New York, NY, United States | Hybrid | Dec 11 |
-| **[National Life Group](https://www.nationallife.com)** | **[Capital Management Intern – Summer 2027](https://jobright.ai/jobs/info/6aa9ff5328e24cb38513dbfd?utm_campaign=1052&utm_source=git)** | Addison, TX, United States | Hybrid | Dec 11 |
+| **[National Life Group](https://www.nationallife.com)** | **[Capital Management Intern – Summer 2027](https://jobright.ai/jobs/info/6aa979286d0edc2d91b09d15?utm_campaign=1052&utm_source=git)** | Addison, TX, United States | Hybrid | Dec 11 |
 | **[Novalyft Media](novalyftmedia.com)** | **[Internal Audit Intern](https://jobright.ai/jobs/info/6b1c39a290b92e4d0cd56767?utm_campaign=1052&utm_source=git)** | Houston, TX, United States | On Site | Dec 11 |
 | **[Rubino](http://www.rubino.com)** | **[Audit (Affordable Housing and Real Estate) Winter Internship](https://jobright.ai/jobs/info/6b1c956d959ce4f699bfc05a?utm_campaign=1052&utm_source=git)** | Bethesda, MD, United States | On Site | Dec 11 |
 | **[Thrivent](https://www.thrivent.com)** | **[Financial Services Field Internship Jensen Beach](https://jobright.ai/jobs/info/6b1c37d5c556152b40921209?utm_campaign=1052&utm_source=git)** | Jensen Beach, FL, United States | On Site | Dec 11 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Marathon Petroleum Corporation](http://www.marathonpetroleum.com)** | **[Intern/Co-Op - Finance (Summer 2027)](https://jobright.ai/jobs/info/6afe02d10324c008a17e37c1?utm_campaign=1052&utm_source=git)** | Findlay, OH, United States | On Site | Dec 11 |
 | **[Galaxy](https://www.galaxy.com)** | **[2027 Ventures Intern - NYC](https://jobright.ai/jobs/info/6aff6a076f4ca73dfeb440a2?utm_campaign=1052&utm_source=git)** | New York City, NY, United States | On Site | Dec 11 |
 | **[WSFS Bank](http://www.wsfsbank.com/)** | **[2027 Summer Internship - Trust & Wealth Finance](https://jobright.ai/jobs/info/6ac6841e064da25272e1acc6?utm_campaign=1052&utm_source=git)** | Wilmington, DE, United States | On Site | Dec 11 |
-| **[StepStone Group](https://www.stepstonegroup.com)** | **[2027 Venture Capital Summer Associate](https://jobright.ai/jobs/info/6a70b2c702d93145bf88ba31?utm_campaign=1052&utm_source=git)** | Baltimore, MD, United States | Hybrid | Dec 11 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

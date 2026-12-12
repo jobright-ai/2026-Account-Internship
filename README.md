@@ -57,6 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Alvarez & Marsal](http://www.alvarezandmarsal.com/)** | **[Intern, Corporate Transaction Tax & Advisory (CTTA) - Summer 2027](https://jobright.ai/jobs/info/6aac163d3d96632d741a9142?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
+| ↳ | **[Intern, Disputes and Investigations - Dallas Summer 2027](https://jobright.ai/jobs/info/6ae37c0977c09cb3bd4a6518?utm_campaign=1052&utm_source=git)** | Dallas, TX, United States | On Site | Dec 12 |
+| **[Bobcat Company](https://www.bobcat.com)** | **[Finance Student Experience - Summer 2027 Job Details / Doosan Corp](https://jobright.ai/jobs/info/6af904f148f3528e5a72e9f5?utm_campaign=1052&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 12 |
 | **[Wichita Public Schools - USD259](https://www.usd259.org)** | **[Co-op Student, Financial Services (Temporary Aide)](https://jobright.ai/jobs/info/6a530411d007ee02d95f9f71?utm_campaign=1052&utm_source=git)** | Wichita, Kansas, United States | On Site | Dec 11 |
 | **[Tiffany & Co.](http://www.tiffany.com)** | **[Internship - Global Financial Systems](https://jobright.ai/jobs/info/6b1ceb7e2e69ff207dfbd04b?utm_campaign=1052&utm_source=git)** | New Jersey, United States | On Site | Dec 11 |
 | ↳ | **[Internship - North America Accounting](https://jobright.ai/jobs/info/6b1ceb45ca2a1f46a59462b3?utm_campaign=1052&utm_source=git)** | Whippany, NJ, United States | On Site | Dec 11 |
@@ -116,7 +119,6 @@ For a complete list, click the following sortable link below:
 | **[Baker Group](http://thebakergroup.com)** | **[Intern - Accounting](https://jobright.ai/jobs/info/6ae5046afb2cd420ace5c116?utm_campaign=1052&utm_source=git)** | Ankeny, IA, United States | On Site | Dec 11 |
 | **[LifeStyles Healthcare](https://www.lifestylesglobal.com/)** | **[Finance Intern](https://jobright.ai/jobs/info/6b16f4cc846376c5e53c68f0?utm_campaign=1052&utm_source=git)** | New York, NY, United States | Hybrid | Dec 11 |
 | **[National Life Group](https://www.nationallife.com)** | **[Capital Management Intern – Summer 2027](https://jobright.ai/jobs/info/6aa979286d0edc2d91b09d15?utm_campaign=1052&utm_source=git)** | Addison, TX, United States | Hybrid | Dec 11 |
-| **[Novalyft Media](novalyftmedia.com)** | **[Internal Audit Intern](https://jobright.ai/jobs/info/6b1c39a290b92e4d0cd56767?utm_campaign=1052&utm_source=git)** | Houston, TX, United States | On Site | Dec 11 |
 | **[Rubino](http://www.rubino.com)** | **[Audit (Affordable Housing and Real Estate) Winter Internship](https://jobright.ai/jobs/info/6b1c956d959ce4f699bfc05a?utm_campaign=1052&utm_source=git)** | Bethesda, MD, United States | On Site | Dec 11 |
 | **[Thrivent](https://www.thrivent.com)** | **[Financial Services Field Internship Jensen Beach](https://jobright.ai/jobs/info/6b1c37d5c556152b40921209?utm_campaign=1052&utm_source=git)** | Jensen Beach, FL, United States | On Site | Dec 11 |
 | **[CIBC](https://www.cibc.com)** | **[2027 Summer Intern - Commercial Banking](https://jobright.ai/jobs/info/6ae2002605a39c3e2c71562f?utm_campaign=1052&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 11 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[PSP Investments | Investissements PSP](https://www.investpsp.com)** | **[Intern, Natural Resources Investments, Latin America (January – April 2027)](https://jobright.ai/jobs/info/6ac6bed2372c01f6cd73ee10?utm_campaign=1052&utm_source=git)** | Montreal, QC, Canada | On Site | Dec 11 |
 | **[Hughes](http://www.hughes.com)** | **[Finance & Accounting Intern](https://jobright.ai/jobs/info/6b1c103049b4975ff6bdd004?utm_campaign=1052&utm_source=git)** | Englewood, CO, United States | On Site | Dec 11 |
 | **[Marathon Petroleum Corporation](http://www.marathonpetroleum.com)** | **[Intern/Co-Op - Finance (Summer 2027)](https://jobright.ai/jobs/info/6afe02d10324c008a17e37c1?utm_campaign=1052&utm_source=git)** | Findlay, OH, United States | On Site | Dec 11 |
-| **[Galaxy](https://www.galaxy.com)** | **[2027 Ventures Intern - NYC](https://jobright.ai/jobs/info/6aff6a076f4ca73dfeb440a2?utm_campaign=1052&utm_source=git)** | New York City, NY, United States | On Site | Dec 11 |
-| **[WSFS Bank](http://www.wsfsbank.com/)** | **[2027 Summer Internship - Trust & Wealth Finance](https://jobright.ai/jobs/info/6ac6841e064da25272e1acc6?utm_campaign=1052&utm_source=git)** | Wilmington, DE, United States | On Site | Dec 11 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

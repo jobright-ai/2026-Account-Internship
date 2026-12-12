@@ -58,6 +58,7 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[Synerga Partners](synergapartners.com)** | **[Accounting - Internship](https://jobright.ai/jobs/info/6b1ca7994818b9566e31ad69?utm_campaign=1052&utm_source=git)** | Houston, TX, United States | On Site | Dec 11 |
+| **[Sourcepass](https://sourcepass.com)** | **[Finance Intern](https://jobright.ai/jobs/info/6b1c157f90b92e4d0cd55b37?utm_campaign=1052&utm_source=git)** | Melville, NY, United States | On Site | Dec 11 |
 | **[Simmons Bank](https://www.simmonsbank.com/)** | **[Audit Intern](https://jobright.ai/jobs/info/6b1c648c90b92e4d0cd5746a?utm_campaign=1052&utm_source=git)** | Little Rock, AR, United States | On Site | Dec 11 |
 | **[Packaging Corporation of America](http://packagingcorp.com)** | **[INTERN/CO-OP - Accounting](https://jobright.ai/jobs/info/6b1c566df37a0e9d31bf6f86?utm_campaign=1052&utm_source=git)** | North Carolina, United States | On Site | Dec 11 |
 | **[IG Gestion de patrimoine](https://www.ig.ca/fr)** | **[Summer Intern 2027 - Corporate Platforms - Finance, Data and Reporting](https://jobright.ai/jobs/info/6b1c9792f37a0e9d31bf8233?utm_campaign=1052&utm_source=git)** | Winnipeg, MB, Canada | Hybrid | Dec 11 |
@@ -104,7 +105,7 @@ For a complete list, click the following sortable link below:
 | **[Novo Nordisk](https://www.novonordisk.com)** | **[Accounting Internship - 2027 Job Details / Mott MacDonald](https://jobright.ai/jobs/info/6b1c285bc556152b40920ce1?utm_campaign=1052&utm_source=git)** | Iselin, NJ, United States | Hybrid | Dec 11 |
 | **[Baker Group](http://thebakergroup.com)** | **[Intern - Accounting](https://jobright.ai/jobs/info/6ae5046afb2cd420ace5c116?utm_campaign=1052&utm_source=git)** | Ankeny, IA, United States | On Site | Dec 11 |
 | **[LifeStyles Healthcare](https://www.lifestylesglobal.com/)** | **[Finance Intern](https://jobright.ai/jobs/info/6b16f4cc846376c5e53c68f0?utm_campaign=1052&utm_source=git)** | New York, NY, United States | Hybrid | Dec 11 |
-| **[National Life Group](https://www.nationallife.com)** | **[Capital Management Intern – Summer 2027](https://jobright.ai/jobs/info/6aa979286d0edc2d91b09d15?utm_campaign=1052&utm_source=git)** | Addison, TX, United States | Hybrid | Dec 11 |
+| **[National Life Group](https://www.nationallife.com)** | **[Capital Management Intern – Summer 2027](https://jobright.ai/jobs/info/6aa9ff5328e24cb38513dbfd?utm_campaign=1052&utm_source=git)** | Addison, TX, United States | Hybrid | Dec 11 |
 | **[Novalyft Media](novalyftmedia.com)** | **[Internal Audit Intern](https://jobright.ai/jobs/info/6b1c39a290b92e4d0cd56767?utm_campaign=1052&utm_source=git)** | Houston, TX, United States | On Site | Dec 11 |
 | **[Rubino](http://www.rubino.com)** | **[Audit (Affordable Housing and Real Estate) Winter Internship](https://jobright.ai/jobs/info/6b1c956d959ce4f699bfc05a?utm_campaign=1052&utm_source=git)** | Bethesda, MD, United States | On Site | Dec 11 |
 | **[Thrivent](https://www.thrivent.com)** | **[Financial Services Field Internship Jensen Beach](https://jobright.ai/jobs/info/6b1c37d5c556152b40921209?utm_campaign=1052&utm_source=git)** | Jensen Beach, FL, United States | On Site | Dec 11 |
@@ -146,7 +147,7 @@ For a complete list, click the following sortable link below:
 | **[Hughes](http://www.hughes.com)** | **[Finance & Accounting Intern](https://jobright.ai/jobs/info/6b1c103049b4975ff6bdd004?utm_campaign=1052&utm_source=git)** | Englewood, CO, United States | On Site | Dec 11 |
 | **[Marathon Petroleum Corporation](http://www.marathonpetroleum.com)** | **[Intern/Co-Op - Finance (Summer 2027)](https://jobright.ai/jobs/info/6afe02d10324c008a17e37c1?utm_campaign=1052&utm_source=git)** | Findlay, OH, United States | On Site | Dec 11 |
 | **[Galaxy](https://www.galaxy.com)** | **[2027 Ventures Intern - NYC](https://jobright.ai/jobs/info/6aff6a076f4ca73dfeb440a2?utm_campaign=1052&utm_source=git)** | New York City, NY, United States | On Site | Dec 11 |
-| **[WSFS Bank](http://www.wsfsbank.com/)** | **[2027 Summer Internship - Trust & Wealth Finance](https://jobright.ai/jobs/info/6ac6841e064da25272e1acc6?utm_campaign=1052&utm_source=git)** | Wilmington, DE, United States | On Site | Dec 11 |
+| **[WSFS Bank](http://www.wsfsbank.com/)** | **[2027 Summer Internship - Trust & Wealth Finance](https://jobright.ai/jobs/info/6ac67df20e027c0f3b3b2ad6?utm_campaign=1052&utm_source=git)** | Wilmington, DE, United States | On Site | Dec 11 |
 | **[StepStone Group](https://www.stepstonegroup.com)** | **[2027 Venture Capital Summer Associate](https://jobright.ai/jobs/info/6a70b2c702d93145bf88ba31?utm_campaign=1052&utm_source=git)** | Baltimore, MD, United States | Hybrid | Dec 11 |
 | **[Bennett Thrasher](http://www.btcpa.net/)** | **[Tax Intern - Spring 2028](https://jobright.ai/jobs/info/6a68d55005bae84301b58a52?utm_campaign=1052&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 11 |
 | **[Feldco Windows, Siding, Doors and Roofing](http://4feldco.com)** | **[Accounting Intern (Summer 2027)](https://jobright.ai/jobs/info/6b1c0c80c556152b409205b5?utm_campaign=1052&utm_source=git)** | Rosemont, IL, United States | On Site | Dec 11 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[SouthState Bank](https://southstatebank.com)** | **[Summer 2027 Commercial Banking Intern Columbia, SC](https://jobright.ai/jobs/info/6ac3e39c064da25272e0ffa5?utm_campaign=1052&utm_source=git)** | Columbia, South Carolina, United States | On Site | Dec 11 |
 | **[Bennett Thrasher](http://www.btcpa.net/)** | **[Audit Intern - Spring 2028](https://jobright.ai/jobs/info/6ab6bd7db3db59402d1021a4?utm_campaign=1052&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 11 |
 | ↳ | **[Tax Intern - Summer 2027](https://jobright.ai/jobs/info/6a8f2b46309e5f224870ab88?utm_campaign=1052&utm_source=git)** | Dallas, TX, United States | On Site | Dec 11 |
-| ↳ | **[Tax Intern - Summer 2027](https://jobright.ai/jobs/info/6a8f1226309e5f224870a280?utm_campaign=1052&utm_source=git)** | Denver, CO, United States | On Site | Dec 11 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

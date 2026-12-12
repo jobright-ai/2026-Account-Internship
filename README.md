@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Eversource Energy](https://www.eversource.com/)** | **[2027 Intern, Financial Analyst - Transmission Rates (Spring & Summer)](https://jobright.ai/jobs/info/6b1c19914818b9566e3185e8?utm_campaign=1052&utm_source=git)** | Berlin, CT, United States | On Site | Dec 11 |
 | **[Novareth](novareth.us)** | **[Transfer Pricing Intern](https://jobright.ai/jobs/info/6b1cd9035ce7b69084d9f1ec?utm_campaign=1052&utm_source=git)** | Charlotte, NC, United States | Hybrid | Dec 11 |
 | **[Robinhood](https://www.robinhood.com)** | **[Financial Reporting Intern (Summer 2027)](https://jobright.ai/jobs/info/6b1c8e754818b9566e31a87c?utm_campaign=1052&utm_source=git)** | Menlo Park, CA, United States | On Site | Dec 11 |
 | **[NSTAR, now Eversource Energy- Follow our new company page, Eversource Energy](http://www.nstar.com/)** | **[2027 Intern, Financial Analyst - Transmission Rates (Spring & Summer)](https://jobright.ai/jobs/info/6b1cc4ef90b92e4d0cd58989?utm_campaign=1052&utm_source=git)** | Berlin, CT, United States | On Site | Dec 11 |
@@ -149,12 +150,11 @@ For a complete list, click the following sortable link below:
 | **[Hughes](http://www.hughes.com)** | **[Finance & Accounting Intern](https://jobright.ai/jobs/info/6b1c103049b4975ff6bdd004?utm_campaign=1052&utm_source=git)** | Englewood, CO, United States | On Site | Dec 11 |
 | **[Marathon Petroleum Corporation](http://www.marathonpetroleum.com)** | **[Intern/Co-Op - Finance (Summer 2027)](https://jobright.ai/jobs/info/6afe02d10324c008a17e37c1?utm_campaign=1052&utm_source=git)** | Findlay, OH, United States | On Site | Dec 11 |
 | **[Galaxy](https://www.galaxy.com)** | **[2027 Ventures Intern - NYC](https://jobright.ai/jobs/info/6aff6a076f4ca73dfeb440a2?utm_campaign=1052&utm_source=git)** | New York City, NY, United States | On Site | Dec 11 |
-| **[WSFS Bank](http://www.wsfsbank.com/)** | **[2027 Summer Internship - Trust & Wealth Finance](https://jobright.ai/jobs/info/6ac67df20e027c0f3b3b2ad6?utm_campaign=1052&utm_source=git)** | Wilmington, DE, United States | On Site | Dec 11 |
+| **[WSFS Bank](http://www.wsfsbank.com/)** | **[2027 Summer Internship - Trust & Wealth Finance](https://jobright.ai/jobs/info/6ac6841e064da25272e1acc6?utm_campaign=1052&utm_source=git)** | Wilmington, DE, United States | On Site | Dec 11 |
 | **[StepStone Group](https://www.stepstonegroup.com)** | **[2027 Venture Capital Summer Associate](https://jobright.ai/jobs/info/6a70b2c702d93145bf88ba31?utm_campaign=1052&utm_source=git)** | Baltimore, MD, United States | Hybrid | Dec 11 |
 | **[Bennett Thrasher](http://www.btcpa.net/)** | **[Tax Intern - Spring 2028](https://jobright.ai/jobs/info/6a68d55005bae84301b58a52?utm_campaign=1052&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 11 |
 | **[Feldco Windows, Siding, Doors and Roofing](http://4feldco.com)** | **[Accounting Intern (Summer 2027)](https://jobright.ai/jobs/info/6b1c0c80c556152b409205b5?utm_campaign=1052&utm_source=git)** | Rosemont, IL, United States | On Site | Dec 11 |
 | **[Aecon Group Inc.](http://www.aecon.com/)** | **[Co-op, Finance Job Details / Aecon](https://jobright.ai/jobs/info/6b1163cd1ea92104b5f80f2c?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 11 |
-| **[Bennett Thrasher](http://www.btcpa.net/)** | **[Tax Intern - Spring 2027](https://jobright.ai/jobs/info/6a68d5383b549b0b531d219e?utm_campaign=1052&utm_source=git)** | Denver, CO, United States | On Site | Dec 11 |
-| **[WSFS Bank](http://www.wsfsbank.com/)** | **[2027 Summer Internship - BMT - Financial & Wealth Planning](https://jobright.ai/jobs/info/6ac684200e027c0f3b3b2cea?utm_campaign=1052&utm_source=git)** | Berwyn, PA, United States | On Site | Dec 11 |
-| **[SouthState Bank](https://southstatebank.com)** | **[Summer 2027 Commercial Banking Intern Columbia, SC](https://jobright.ai/jobs/info/6ac3e39c064da25272e0ffa5?utm_campaign=1052&utm_source=git)** | Columbia, South Carolina, United States | On Site | Dec 11 |
+| **[BPM LLP](https://www.bpm.com)** | **[Tax Intern (Winter 2027)- Part Time](https://jobright.ai/jobs/info/6b1cdf9275a7562d0085e3e0?utm_campaign=1052&utm_source=git)** | San Jose, CA, United States | On Site | Dec 11 |
+| ↳ | **[Tax Intern (Winter 2027)- Part Time](https://jobright.ai/jobs/info/6b1ce2aaf37a0e9d31bf8d85?utm_campaign=1052&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 11 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

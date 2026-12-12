@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[NSTAR, now Eversource Energy- Follow our new company page, Eversource Energy](http://www.nstar.com/)** | **[2027 Intern, Financial Analyst - Transmission Rates (Spring & Summer)](https://jobright.ai/jobs/info/6b1cc4ef90b92e4d0cd58989?utm_campaign=1052&utm_source=git)** | Berlin, CT, United States | On Site | Dec 11 |
 | **[Synerga Partners](synergapartners.com)** | **[Accounting - Internship](https://jobright.ai/jobs/info/6b1ca7994818b9566e31ad69?utm_campaign=1052&utm_source=git)** | Houston, TX, United States | On Site | Dec 11 |
 | **[Sourcepass](https://sourcepass.com)** | **[Finance Intern](https://jobright.ai/jobs/info/6b1c157f90b92e4d0cd55b37?utm_campaign=1052&utm_source=git)** | Melville, NY, United States | On Site | Dec 11 |
 | **[Simmons Bank](https://www.simmonsbank.com/)** | **[Audit Intern](https://jobright.ai/jobs/info/6b1c648c90b92e4d0cd5746a?utm_campaign=1052&utm_source=git)** | Little Rock, AR, United States | On Site | Dec 11 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[WSFS Bank](http://www.wsfsbank.com/)** | **[2027 Summer Internship - BMT - Financial & Wealth Planning](https://jobright.ai/jobs/info/6ac684200e027c0f3b3b2cea?utm_campaign=1052&utm_source=git)** | Berwyn, PA, United States | On Site | Dec 11 |
 | **[SouthState Bank](https://southstatebank.com)** | **[Summer 2027 Commercial Banking Intern Columbia, SC](https://jobright.ai/jobs/info/6ac3e39c064da25272e0ffa5?utm_campaign=1052&utm_source=git)** | Columbia, South Carolina, United States | On Site | Dec 11 |
 | **[Bennett Thrasher](http://www.btcpa.net/)** | **[Audit Intern - Spring 2028](https://jobright.ai/jobs/info/6ab6bd7db3db59402d1021a4?utm_campaign=1052&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 11 |
-| ↳ | **[Tax Intern - Summer 2027](https://jobright.ai/jobs/info/6a8f2b46309e5f224870ab88?utm_campaign=1052&utm_source=git)** | Dallas, TX, United States | On Site | Dec 11 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

@@ -57,6 +57,11 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Axos Bank](https://www.axosbank.com/)** | **[Accounting Intern](https://jobright.ai/jobs/info/6afe48158cffea7c97c91d7d?utm_campaign=1052&utm_source=git)** | San Diego, CA, United States | On Site | Dec 14 |
+| ↳ | **[Accounting Intern](https://jobright.ai/jobs/info/6adf8a0b9e3e874dbfbad569?utm_campaign=1052&utm_source=git)** | San Diego, CA, United States | On Site | Dec 14 |
+| ↳ | **[Accounting Intern](https://jobright.ai/jobs/info/6b2094d1b60c288f0739db46?utm_campaign=1052&utm_source=git)** | San Diego, CA, United States | On Site | Dec 14 |
+| ↳ | **[Accounting Intern](https://jobright.ai/jobs/info/6ac858ea6355f8776ff14f84?utm_campaign=1052&utm_source=git)** | Omaha, NE, United States | On Site | Dec 14 |
+| ↳ | **[Accounting Intern](https://jobright.ai/jobs/info/6ac008230e027c0f3b39f6bc?utm_campaign=1052&utm_source=git)** | San Diego, CA, United States | On Site | Dec 14 |
 | **[Ferrara](https://www.ferrara.com)** | **[Finance Internship Program 2027](https://jobright.ai/jobs/info/6b207636999440b862fdc8e2?utm_campaign=1052&utm_source=git)** | Chicago, IL, United States | On Site | Dec 14 |
 | **[Jamestown](http://www.jamestownlp.com/)** | **[Tax Intern](https://jobright.ai/jobs/info/6aff85c36f4ca73dfeb453f4?utm_campaign=1052&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 14 |
 | **[F.N.B. Corporation](https://www.fnb-online.com)** | **[Summer 2027 Treasury Intern](https://jobright.ai/jobs/info/6b204c4f8c0267a494463957?utm_campaign=1052&utm_source=git)** | Pittsburgh, PA, United States | On Site | Dec 14 |
@@ -65,6 +70,9 @@ For a complete list, click the following sortable link below:
 | **[PCCP](http://pccpllc.com)** | **[Summer Intern, Equity Asset Management](https://jobright.ai/jobs/info/6b208d1ce336e7f922a2da6a?utm_campaign=1052&utm_source=git)** | El Segundo, CA, United States | On Site | Dec 14 |
 | **[Davie](https://www.davie.ca)** | **[Procurement intern](https://jobright.ai/jobs/info/6b2042484ae9a950287bc6cf?utm_campaign=1052&utm_source=git)** | Lévis, QC, Canada | On Site | Dec 14 |
 | **[Symetra](http://www.symetra.com)** | **[2027 Stop Loss Underwriting Internship](https://jobright.ai/jobs/info/6b2055bfb85f755e2216e417?utm_campaign=1052&utm_source=git)** | Washington, United States | Remote | Dec 14 |
+| **[Cerity Partners](https://ceritypartners.com)** | **[Summer 2027 Wealth Management Intern](https://jobright.ai/jobs/info/6af354c57c81de7a524be87e?utm_campaign=1052&utm_source=git)** | Grand Rapids, MI, United States | Hybrid | Dec 14 |
+| ↳ | **[Summer 2027 Wealth Management Internship](https://jobright.ai/jobs/info/6adf9d839a8c91d5c3587459?utm_campaign=1052&utm_source=git)** | Denver, CO, United States | Hybrid | Dec 14 |
+| ↳ | **[Summer 2027 Wealth Management Internship](https://jobright.ai/jobs/info/6b20779ab85f755e2216ef0f?utm_campaign=1052&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 14 |
 | **[Coach USA](http://www.coachusa.com)** | **[Finance Intern](https://jobright.ai/jobs/info/6b208613b60c288f0739d74e?utm_campaign=1052&utm_source=git)** | Paramus, NJ, United States | On Site | Dec 14 |
 | **[Pierce Manufacturing](http://www.piercemfg.com/)** | **[Finance Intern](https://jobright.ai/jobs/info/6b205d250f54700d3388ecd2?utm_campaign=1052&utm_source=git)** | Oshkosh, WI, United States | On Site | Dec 14 |
 | **[Panasonic North America](https://www.na.panasonic.com/)** | **[Data Analytics Internal Audit Intern](https://jobright.ai/jobs/info/6b20843b5db7d5b78193cc6a?utm_campaign=1052&utm_source=git)** | Newark, NJ, United States | On Site | Dec 14 |
@@ -76,9 +84,9 @@ For a complete list, click the following sortable link below:
 | **[Tactile Medical](https://tactilemedical.com)** | **[Finance Intern](https://jobright.ai/jobs/info/6b0e064b2899ca384738c840?utm_campaign=1052&utm_source=git)** | Minneapolis, MN, United States | Hybrid | Dec 14 |
 | **[General Atlantic](http://www.generalatlantic.com)** | **[Summer Analyst, Class of 2028, Wavebreak](https://jobright.ai/jobs/info/6b0de841f91499900ee5ab98?utm_campaign=1052&utm_source=git)** | New York, New York, United States | On Site | Dec 14 |
 | **[AV](https://www.avinc.com/)** | **[Finance Intern](https://jobright.ai/jobs/info/6b2049f3e8907145b65b616b?utm_campaign=1052&utm_source=git)** | Simi Valley, CA, United States | On Site | Dec 14 |
-| **[Platform Accounting Group](https://platformag.com)** | **[Spring Tax Intern](https://jobright.ai/jobs/info/6b1725e9846376c5e53c8d46?utm_campaign=1052&utm_source=git)** | Napa, CA, United States | On Site | Dec 14 |
+| **[Platform Accounting Group](https://platformag.com)** | **[Spring Tax Intern](https://jobright.ai/jobs/info/6b2067f9cc9b43b09beb5615?utm_campaign=1052&utm_source=git)** | Hagerstown, MD, United States | On Site | Dec 14 |
+| ↳ | **[Spring Tax Intern](https://jobright.ai/jobs/info/6b1725e9846376c5e53c8d46?utm_campaign=1052&utm_source=git)** | Napa, CA, United States | On Site | Dec 14 |
 | ↳ | **[Spring Tax Intern](https://jobright.ai/jobs/info/6b187383125a56f8b6ca3949?utm_campaign=1052&utm_source=git)** | Danville, CA, United States | On Site | Dec 14 |
-| ↳ | **[Spring Tax Intern](https://jobright.ai/jobs/info/6b2067f9cc9b43b09beb5615?utm_campaign=1052&utm_source=git)** | Hagerstown, MD, United States | On Site | Dec 14 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Analyst Intern, Financial Engineering & Modeling- Summer 2027 - Toronto](https://jobright.ai/jobs/info/6b207bf9b85f755e2216efe2?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 14 |
 | **[Menasha Corporation](http://www.menashacorporation.com/)** | **[Finance Intern](https://jobright.ai/jobs/info/6b1b08a033da2cbc90ec4eea?utm_campaign=1052&utm_source=git)** | Neenah, WI, United States | Hybrid | Dec 14 |
 | **[JMT](http://jmt.com/)** | **[Accounting Intern](https://jobright.ai/jobs/info/6b20569c0f54700d3388e9ee?utm_campaign=1052&utm_source=git)** | Hunt Valley, MD, United States | On Site | Dec 14 |
@@ -105,9 +113,9 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Finance Intern – Undergrad Internship – Summer 2027](https://jobright.ai/jobs/info/6ac992dbc3a8af9c54a0b23d?utm_campaign=1052&utm_source=git)** | Mooresville, NC, United States | On Site | Dec 14 |
 | **[Obra Real Estate](https://www.obrare.com)** | **[2027 Summer Analyst, Real Estate Asset Management](https://jobright.ai/jobs/info/6b2068c6e8907145b65b6c8c?utm_campaign=1052&utm_source=git)** | Chicago, IL, United States | On Site | Dec 14 |
 | **[RBC](https://www.rbc.com)** | **[2028 Capital Markets, Global Investment Banking Summer Analyst (4 Months)](https://jobright.ai/jobs/info/6b201c275db7d5b78193a827?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
-| ↳ | **[2028 Capital Markets, Global Investment Banking Summer Analyst (4 Months)](https://jobright.ai/jobs/info/6b201c4ea3e8a71b2c7de84b?utm_campaign=1052&utm_source=git)** | Vancouver, BC, Canada | On Site | Dec 14 |
 | ↳ | **[2027 Capital Markets, COO Group, Summer Analyst (4 months)](https://jobright.ai/jobs/info/6b201c99999440b862fdaa1d?utm_campaign=1052&utm_source=git)** | Bedford, NS, Canada | On Site | Dec 14 |
 | ↳ | **[Summer 2027 Student - Financial Analyst, Commercial Banking](https://jobright.ai/jobs/info/6b201c52b85f755e2216cfbc?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
+| ↳ | **[2028 Capital Markets, Global Investment Banking Summer Analyst (4 Months)](https://jobright.ai/jobs/info/6b201c4ea3e8a71b2c7de84b?utm_campaign=1052&utm_source=git)** | Vancouver, BC, Canada | On Site | Dec 14 |
 | **[GoMaterials](https://www.gomaterials.com/)** | **[Finance and Accounting Intern - Winter 2027](https://jobright.ai/jobs/info/6b2066d6a3e8a71b2c7e0385?utm_campaign=1052&utm_source=git)** | Montreal, QC, Canada | Hybrid | Dec 14 |
 | **[RBC](https://www.rbc.com)** | **[2027 CFO, Summer Financial Analyst, ALM Macro Hedging (4 Months)](https://jobright.ai/jobs/info/6b201c2d999440b862fda9e0?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
 | ↳ | **[2027 CFO, Summer HQLA Portfolio Management Intern – Co-op (4 Months)](https://jobright.ai/jobs/info/6b201c2fcc9b43b09beb3b8c?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
@@ -149,12 +157,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Tax Intern, Core Tax Services - Summer 2028 (Philadelphia)](https://jobright.ai/jobs/info/6b201889b85f755e2216ce15?utm_campaign=1052&utm_source=git)** | Philadelphia, PA, United States | On Site | Dec 14 |
 | **[Michigan Ag Commodities](http://www.michag.com)** | **[Accounting Assistant - Middleton (temporary - January-June)](https://jobright.ai/jobs/info/6b20a22de336e7f922a2ddb1?utm_campaign=1052&utm_source=git)** | Middleton, Michigan, United States | On Site | Dec 14 |
 | **[Border States](https://www.borderstates.com)** | **[BSC Intern - Financial Shared Services](https://jobright.ai/jobs/info/6b202f198c0267a494462fdc?utm_campaign=1052&utm_source=git)** | Fargo, ND, United States | On Site | Dec 14 |
-| **[CohnReznick](http://www.cohnreznick.com/)** | **[Audit Winter 2028 Internship – Parsippany, NJ](https://jobright.ai/jobs/info/6b1a846733da2cbc90ec1767?utm_campaign=1052&utm_source=git)** | Parsippany, NJ, United States | Hybrid | Dec 14 |
-| ↳ | **[Audit Winter 2028 Internship - Atlanta, GA](https://jobright.ai/jobs/info/6b1a82d94bab701e690c6e7d?utm_campaign=1052&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 14 |
-| ↳ | **[Government Contract Audit Advisory Summer 2027 Internship – Tysons, VA](https://jobright.ai/jobs/info/6b1af8231cfd1407e7fdf7bd?utm_campaign=1052&utm_source=git)** | Tysons, VA, United States | Hybrid | Dec 14 |
-| ↳ | **[Tax Winter 2028 Internship - Atlanta, GA](https://jobright.ai/jobs/info/6b1af64162673928271bb356?utm_campaign=1052&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 14 |
-| **[Avista](https://myavista.com)** | **[Strategic Investments Intern (Finance, Engineering, Entrepreneurship Majors)](https://jobright.ai/jobs/info/6b201228cc9b43b09beb3839?utm_campaign=1052&utm_source=git)** | Spokane, WA, United States | On Site | Dec 14 |
-| **[Grant Thornton (US)](https://www.grantthornton.com)** | **[Audit IT Assurance Intern - Summer 2027](https://jobright.ai/jobs/info/6ae8b9df777c336eb6d656c8?utm_campaign=1052&utm_source=git)** | Tulsa, OK, United States | Hybrid | Dec 14 |
-| **[Doane Grant Thornton LLP](https://www.doanegrantthornton.ca)** | **[Co-op, Financial Reporting Advisory Services [Summer 2027]](https://jobright.ai/jobs/info/6b201bf1b60c288f0739b23c?utm_campaign=1052&utm_source=git)** | Mississauga, ON, Canada | On Site | Dec 14 |
-| **[Atlas Copco Group](https://www.atlascopcogroup.com)** | **[Credit & Collections Intern - Rock Hill, SC](https://jobright.ai/jobs/info/6b202a2e8c0267a494462df5?utm_campaign=1052&utm_source=git)** | Rock Hill, SC, United States | Hybrid | Dec 14 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Aon](http://www.aon.com)** | **[2027 NFP Finance Intern (Hybrid)](https://jobright.ai/jobs/info/6b22c05793b485be5434077d?utm_campaign=1052&utm_source=git)** | Bethesda, MD, United States | Hybrid | Dec 16 |
 | **[TalentRise Solutions](https://www.linkedin.com/company/79467745)** | **[Accounting Intern](https://jobright.ai/jobs/info/6b237d1ce1324869ae9fa31b?utm_campaign=1052&utm_source=git)** | Houston, TX, United States | On Site | Dec 16 |
 | **[BDO](https://www.bdo.global/en-gb/home)** | **[Tax Intern, Business Incentives Group - Summer 2027 (Boston)](https://jobright.ai/jobs/info/6b235dfb155d4348d2e28da1?utm_campaign=1052&utm_source=git)** | Boston, MA, United States | On Site | Dec 16 |
 | **[Analog Devices](http://www.analog.com)** | **[Finance and Analytics AI Intern](https://jobright.ai/jobs/info/6b23450e665b591caac41316?utm_campaign=1052&utm_source=git)** | Wilmington, MA, United States | On Site | Dec 16 |
@@ -73,8 +74,8 @@ For a complete list, click the following sortable link below:
 | **[Hilcorp](http://www.hilcorp.com)** | **[I-27006 - Finance Co-Op Student](https://jobright.ai/jobs/info/6b2308fed650a1260a429f79?utm_campaign=1052&utm_source=git)** | Houston, TX, United States | On Site | Dec 16 |
 | **[EisnerAmper](http://www.eisneramper.com)** | **[2027 Assurance Summer Intern - Not for Profit](https://jobright.ai/jobs/info/6b2340581088b4cc18e484c2?utm_campaign=1052&utm_source=git)** | La Jolla, CA, United States | Hybrid | Dec 16 |
 | **[MKM Partners](http://mkmpartners.com)** | **[Equity Research Intern](https://jobright.ai/jobs/info/6b232d9093b485be54345223?utm_campaign=1052&utm_source=git)** | Newport Beach, CA, United States | On Site | Dec 16 |
-| **[Origin Bank](https://www.origin.bank/en/)** | **[Commercial Lending Intern](https://jobright.ai/jobs/info/6b21bd5d3e9ec7da8310db7f?utm_campaign=1052&utm_source=git)** | Ruston, LA, United States | On Site | Dec 16 |
-| ↳ | **[Commercial Lending Intern](https://jobright.ai/jobs/info/6b21bd563e9ec7da8310db79?utm_campaign=1052&utm_source=git)** | Monroe, LA, United States | On Site | Dec 16 |
+| **[Origin Bank](https://www.origin.bank/en/)** | **[Commercial Lending Intern](https://jobright.ai/jobs/info/6b21bd563e9ec7da8310db79?utm_campaign=1052&utm_source=git)** | Monroe, LA, United States | On Site | Dec 16 |
+| ↳ | **[Commercial Lending Intern](https://jobright.ai/jobs/info/6b21bd5d3e9ec7da8310db7f?utm_campaign=1052&utm_source=git)** | Ruston, LA, United States | On Site | Dec 16 |
 | ↳ | **[Internal Audit Intern](https://jobright.ai/jobs/info/6b232d20665b591caac4092a?utm_campaign=1052&utm_source=git)** | Ruston, LA, United States | On Site | Dec 16 |
 | **[Allworth Airline Advisors (Formerly RAA)](http://raa.com/)** | **[Financial Planning Intern - Albuquerque, NM (Summer 2027)](https://jobright.ai/jobs/info/6b232921714c4b0694cf2779?utm_campaign=1052&utm_source=git)** | Albuquerque, NM, United States | Hybrid | Dec 16 |
 | **[Mead & Hunt](https://meadhunt.com/)** | **[Procurement Intern](https://jobright.ai/jobs/info/6b22ddee714c4b0694cefd55?utm_campaign=1052&utm_source=git)** | Fenton, MO, United States | On Site | Dec 16 |
@@ -110,9 +111,9 @@ For a complete list, click the following sortable link below:
 | **[JPS Composite Materials](https://jpscm.com)** | **[Credit Intern](https://jobright.ai/jobs/info/6b22c450665b591caac3c3a3?utm_campaign=1052&utm_source=git)** | Summit, NJ, United States | On Site | Dec 16 |
 | **[Aline Accounting Partners](https://www.alineaccounting.com)** | **[Tax Intern](https://jobright.ai/jobs/info/6b2346691088b4cc18e48662?utm_campaign=1052&utm_source=git)** | Decatur, GA, United States | On Site | Dec 16 |
 | **[WebBank](http://webbank.com)** | **[Credit Intern](https://jobright.ai/jobs/info/6b22dfee665b591caac3dfcd?utm_campaign=1052&utm_source=git)** | Summit, NJ, United States | On Site | Dec 16 |
-| **[Cohen & Co](https://www.cohenco.com)** | **[Tax Intern, Summer 2028](https://jobright.ai/jobs/info/6b230c28a6f00505d4e6562c?utm_campaign=1052&utm_source=git)** | Youngstown, OH, United States | Hybrid | Dec 16 |
-| ↳ | **[Assurance Intern, Spring 2028](https://jobright.ai/jobs/info/6b230c26714c4b0694cf1659?utm_campaign=1052&utm_source=git)** | Denver, CO, United States | Hybrid | Dec 16 |
+| **[Cohen & Co](https://www.cohenco.com)** | **[Assurance Intern, Spring 2028](https://jobright.ai/jobs/info/6b230c26714c4b0694cf1659?utm_campaign=1052&utm_source=git)** | Denver, CO, United States | Hybrid | Dec 16 |
 | ↳ | **[Assurance Intern, Summer 2028](https://jobright.ai/jobs/info/6b230c2693b485be54343feb?utm_campaign=1052&utm_source=git)** | Youngstown, OH, United States | Hybrid | Dec 16 |
+| ↳ | **[Tax Intern, Summer 2028](https://jobright.ai/jobs/info/6b230c28a6f00505d4e6562c?utm_campaign=1052&utm_source=git)** | Youngstown, OH, United States | Hybrid | Dec 16 |
 | **[NRG Energy](http://www.nrg.com/)** | **[Audit Capabilities & Technology Intern](https://jobright.ai/jobs/info/6b22c04b665b591caac3bf26?utm_campaign=1052&utm_source=git)** | Houston, TX, United States | Hybrid | Dec 16 |
 | **[Ryan](http://ryan.com)** | **[Summer 2027 Intern, Credits and Incentives](https://jobright.ai/jobs/info/6b22f06b714c4b0694cf06b5?utm_campaign=1052&utm_source=git)** | The Woodlands, TX, United States | On Site | Dec 16 |
 | **[WebBank](http://webbank.com)** | **[Accounting Intern](https://jobright.ai/jobs/info/6b22dfed665b591caac3dfca?utm_campaign=1052&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 16 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[ITW](http://www.itw.com/)** | **[Accounting Intern - Summer of 2027](https://jobright.ai/jobs/info/6b22a899d650a1260a42583d?utm_campaign=1052&utm_source=git)** | Troy, OH, United States | On Site | Dec 16 |
 | **[Univest](http://www.univest.net/)** | **[SBA Credit Intern](https://jobright.ai/jobs/info/6b05a93cd43f730eab594f09?utm_campaign=1052&utm_source=git)** | West Lawn, PA, United States | On Site | Dec 16 |
 | **[Kindred Credit Union](https://www.kindredcu.com/)** | **[Accounting Representative](https://jobright.ai/jobs/info/6b22b702a6f00505d4e613a2?utm_campaign=1052&utm_source=git)** | Kitchener, ON, Canada | On Site | Dec 16 |
-| **[AutoNation](http://autonation.com/)** | **[AN Finance Credit Intern](https://jobright.ai/jobs/info/6b229627d650a1260a425090?utm_campaign=1052&utm_source=git)** | Fort Lauderdale, FL, United States | On Site | Dec 16 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

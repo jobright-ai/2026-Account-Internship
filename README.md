@@ -57,15 +57,27 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Stratagem One](stratagemone.com)** | **[Finance Intern](https://jobright.ai/jobs/info/6b268b798adab3bec560e210?utm_campaign=1052&utm_source=git)** | Andover, MA, United States | On Site | Dec 19 |
+| **[Wall Street Oasis](http://www.WallStreetOasis.com)** | **[Equity Research Intern](https://jobright.ai/jobs/info/6b268b08b389ac6326ac59e2?utm_campaign=1052&utm_source=git)** | United States | Remote | Dec 19 |
+| ↳ | **[Equity Research Intern](https://jobright.ai/jobs/info/6b268abb14df4cb6e63c9533?utm_campaign=1052&utm_source=git)** | Canada | Remote | Dec 19 |
+| **[Schneider Downs](https://www.schneiderdowns.com/)** | **[2028 Tax Summer Intern](https://jobright.ai/jobs/info/6aecf6643967d67f635a15fd?utm_campaign=1052&utm_source=git)** | Columbus, OH, United States | Hybrid | Dec 19 |
+| **[Voya Financial](https://www.voya.com/)** | **[Summer Student - Investment Analytics](https://jobright.ai/jobs/info/6b0dde63f91499900ee5a431?utm_campaign=1052&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 19 |
 | **[Wall Street Oasis](http://www.WallStreetOasis.com)** | **[Investment Banking Intern](https://jobright.ai/jobs/info/6b2682868adab3bec560e177?utm_campaign=1052&utm_source=git)** | Canada | Remote | Dec 19 |
-| ↳ | **[Investment Banking Intern](https://jobright.ai/jobs/info/6b267dc114df4cb6e63c9484?utm_campaign=1052&utm_source=git)** | United States | Remote | Dec 19 |
+| **[Precision Castparts](http://precast.com)** | **[Finance Co-Op](https://jobright.ai/jobs/info/6b1affeac431073053253848?utm_campaign=1052&utm_source=git)** | Henderson, NV, United States | On Site | Dec 19 |
+| ↳ | **[Co-Op, Finance](https://jobright.ai/jobs/info/6b1afd468a4d453428afec92?utm_campaign=1052&utm_source=git)** | Irvine, CA, United States | On Site | Dec 19 |
+| ↳ | **[Finance Co-Op](https://jobright.ai/jobs/info/6b1b124d62673928271bbeda?utm_campaign=1052&utm_source=git)** | Tukwila, WA, United States | On Site | Dec 19 |
+| ↳ | **[Finance Co-Op (Summer 2027)](https://jobright.ai/jobs/info/6b1b04eb33da2cbc90ec4cd3?utm_campaign=1052&utm_source=git)** | Mentor, OH, United States | On Site | Dec 19 |
+| **[Wall Street Oasis](http://www.WallStreetOasis.com)** | **[Investment Banking Intern](https://jobright.ai/jobs/info/6b267dc114df4cb6e63c9484?utm_campaign=1052&utm_source=git)** | United States | Remote | Dec 19 |
+| **[Vertiv](https://www.Vertiv.com)** | **[Procurement Intern (Summer 2027)](https://jobright.ai/jobs/info/6a7ce2b1a346cb6c8d5f0af4?utm_campaign=1052&utm_source=git)** | Westerville, OH, United States | On Site | Dec 19 |
+| **[American Equity](http://www.american-equity.com)** | **[Accounting Intern](https://jobright.ai/jobs/info/6a99d1d113883870605909dc?utm_campaign=1052&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 19 |
+| **[Mondelēz International](https://www.mondelezinternational.com/)** | **[Corporate Finance Intern](https://jobright.ai/jobs/info/6b078fbec4f040f478a440ee?utm_campaign=1052&utm_source=git)** | East Hanover, NJ, United States | On Site | Dec 19 |
 | **[LionTree](http://liontree.com)** | **[LionTree - 2028 US Advisory Summer Analyst - NY](https://jobright.ai/jobs/info/6ac93bedc3a8af9c54a09d61?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
 | **[Waites](https://waites.net)** | **[Accounting Intern (Spring 2027)](https://jobright.ai/jobs/info/6b09bfff62c6023db3022707?utm_campaign=1052&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 19 |
 | **[PathQuest](https://www.linkedin.com/company/88472978)** | **[Remote ~   Finance Intern](https://jobright.ai/jobs/info/6b2661f814df4cb6e63c90f7?utm_campaign=1052&utm_source=git)** | Austin, TX, United States | Remote | Dec 19 |
 | **[International Air Transport Association (IATA)](http://www.iata.org)** | **[Intern, Corporate Finance](https://jobright.ai/jobs/info/6aeb5838f40efa43f4a161f6?utm_campaign=1052&utm_source=git)** | Montreal, QC, Canada | On Site | Dec 19 |
 | **[Plante Moran](http://www.plantemoran.com)** | **[2028 Audit or Tax Intern](https://jobright.ai/jobs/info/6ad297d125289a0b3bf57d84?utm_campaign=1052&utm_source=git)** | Southfield, Michigan, United States | Hybrid | Dec 19 |
-| ↳ | **[2027 Tax Solutions Group Intern](https://jobright.ai/jobs/info/6a52e509d007ee02d95f97f1?utm_campaign=1052&utm_source=git)** | Chicago, Illinois, United States | Hybrid | Dec 19 |
 | ↳ | **[2028 Tax Solutions Group Intern](https://jobright.ai/jobs/info/6a9076b37c32860d14cf98b6?utm_campaign=1052&utm_source=git)** | Chicago, Illinois, United States | Hybrid | Dec 19 |
+| ↳ | **[2027 Tax Solutions Group Intern](https://jobright.ai/jobs/info/6a52e509d007ee02d95f97f1?utm_campaign=1052&utm_source=git)** | Chicago, Illinois, United States | Hybrid | Dec 19 |
 | **[PKF O'Connor Davies](https://www.pkfib.com)** | **[Summer Audit Intern (2027) - Harrison, NY](https://jobright.ai/jobs/info/6a974b35b22f636c81417326?utm_campaign=1052&utm_source=git)** | Harrison, New York, United States | On Site | Dec 19 |
 | **[Booz Allen Hamilton](http://www.boozallen.com)** | **[University - Summer 27, Pricing Intern](https://jobright.ai/jobs/info/6b0961da62c6023db30212e9?utm_campaign=1052&utm_source=git)** | McLean, VA, United States | On Site | Dec 19 |
 | **[Plante Moran](http://www.plantemoran.com)** | **[2028 State and Local Tax (SALT) Intern](https://jobright.ai/jobs/info/6a8f14c7d7c91d0cf446d6c2?utm_campaign=1052&utm_source=git)** | Chicago, Illinois, United States | Hybrid | Dec 19 |
@@ -145,16 +157,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Intern - Credit](https://jobright.ai/jobs/info/6b25824ab389ac6326ac1818?utm_campaign=1052&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 18 |
 | ↳ | **[Intern - Corporate Banking](https://jobright.ai/jobs/info/6b2582458c05d77f41265ae9?utm_campaign=1052&utm_source=git)** | Tampa, FL, United States | On Site | Dec 18 |
 | ↳ | **[Intern - Private Wealth Management](https://jobright.ai/jobs/info/6b258237b389ac6326ac1808?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
-| ↳ | **[Intern - Credit Risk Middle Market](https://jobright.ai/jobs/info/6b25824914df4cb6e63c5121?utm_campaign=1052&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 18 |
-| ↳ | **[Intern - Credit Risk](https://jobright.ai/jobs/info/6b25822a8c05d77f41265aca?utm_campaign=1052&utm_source=git)** | Orlando, FL, United States | On Site | Dec 18 |
-| ↳ | **[Intern - Treasury Solutions](https://jobright.ai/jobs/info/6b258257095adb9185285a96?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
-| ↳ | **[Intern - Credit Risk Middle Market](https://jobright.ai/jobs/info/6b25824214df4cb6e63c5118?utm_campaign=1052&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 18 |
-| ↳ | **[Intern - Business Banking](https://jobright.ai/jobs/info/6b2582248adab3bec5609ee2?utm_campaign=1052&utm_source=git)** | Tampa, FL, United States | On Site | Dec 18 |
-| ↳ | **[Intern - Credit - Middle Market](https://jobright.ai/jobs/info/6b2582436b78cb6383705dbd?utm_campaign=1052&utm_source=git)** | Tampa, FL, United States | On Site | Dec 18 |
-| ↳ | **[Intern - Credit Risk Middle Market](https://jobright.ai/jobs/info/6b25823914df4cb6e63c5111?utm_campaign=1052&utm_source=git)** | Los Angeles, California, United States | On Site | Dec 18 |
-| ↳ | **[Intern - Credit Risk](https://jobright.ai/jobs/info/6b2582518c05d77f41265af3?utm_campaign=1052&utm_source=git)** | Jericho, NY, United States | On Site | Dec 18 |
-| ↳ | **[Intern - Credit Risk](https://jobright.ai/jobs/info/6b25823d8c05d77f41265adb?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
-| ↳ | **[Intern - Credit Risk](https://jobright.ai/jobs/info/6b258235095adb9185285a7b?utm_campaign=1052&utm_source=git)** | Tampa, Florida, United States | On Site | Dec 18 |
-| ↳ | **[Intern - Corporate Treasury / Liquidity](https://jobright.ai/jobs/info/6b258237b389ac6326ac180a?utm_campaign=1052&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 18 |
-| ↳ | **[Intern - Syndicated Finance](https://jobright.ai/jobs/info/6b258245b389ac6326ac1812?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

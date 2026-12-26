@@ -57,11 +57,14 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Orlin Circle](https://www.linkedin.com/company/108614115)** | **[Accounting Intern](https://jobright.ai/jobs/info/6b2f6de5253dbcd7bb022951?utm_campaign=1052&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 25 |
+| **[Solom](https://solom.earth)** | **[Grants and Non-Dilutive Funding Intern → Full-Time Pathway](https://jobright.ai/jobs/info/6b2f684776ff64cd1eb48fc7?utm_campaign=1052&utm_source=git)** | United States | Remote | Dec 25 |
+| **[Federal Home Loan Bank of Indianapolis (FHLBI)](https://www.fhlbi.com)** | **[Financial Controls Intern](https://jobright.ai/jobs/info/6adfb3e85dc7953215a41ecb?utm_campaign=1052&utm_source=git)** | Indianapolis, IN, United States | Hybrid | Dec 25 |
 | **[Taylor Corporation](https://www.taylor.com/)** | **[Accounting Intern](https://jobright.ai/jobs/info/6b0f346f31395938f8c3f037?utm_campaign=1052&utm_source=git)** | North Mankato, MN, United States | Remote | Dec 25 |
 | **[PIMCO](http://www.pimco.com)** | **[2027 MBA Summer Intern – Credit Research Analyst, US](https://jobright.ai/jobs/info/6a971dd5455eaf6a08c1ac64?utm_campaign=1052&utm_source=git)** | Newport Beach, CA, United States | On Site | Dec 25 |
 | ↳ | **[2027 MBA /MFE Summer Intern – Associate, Portfolio Management](https://jobright.ai/jobs/info/6a97213db22f636c814160be?utm_campaign=1052&utm_source=git)** | Newport Beach, CA, United States | On Site | Dec 25 |
 | **[Synerga Partners](synergapartners.com)** | **[{Finance Internship}](https://jobright.ai/jobs/info/6b2f21c64eb7c84abdda91f7?utm_campaign=1052&utm_source=git)** | Madison, WI, United States | On Site | Dec 25 |
-| **[Tyson Foods](http://tysonfoods.com)** | **[Corporate Finance Year-round Intern](https://jobright.ai/jobs/info/6b2326681088b4cc18e478d5?utm_campaign=1052&utm_source=git)** | Springdale, AR, United States | On Site | Dec 25 |
+| **[Tyson Foods](http://tysonfoods.com)** | **[Corporate Finance Year-round Intern](https://jobright.ai/jobs/info/6b231809714c4b0694cf1f9d?utm_campaign=1052&utm_source=git)** | Springdale, AR, United States | On Site | Dec 25 |
 | **[BPM LLP](https://www.bpm.com)** | **[Tax Intern (Winter 2027)- Part Time](https://jobright.ai/jobs/info/6b1c6ab92e69ff207dfbb93a?utm_campaign=1052&utm_source=git)** | San Jose, CA, United States | Hybrid | Dec 25 |
 | ↳ | **[Tax Intern (Winter 2027) - Full Time](https://jobright.ai/jobs/info/6b1c6feb75a7562d0085ceee?utm_campaign=1052&utm_source=git)** | San Jose, CA, United States | Hybrid | Dec 25 |
 | **[Sony Electronics](http://www.sony.com)** | **[Tax Intern](https://jobright.ai/jobs/info/6ad8cf3b54bbabbab0708e86?utm_campaign=1052&utm_source=git)** | Culver City, CA, United States | On Site | Dec 25 |
@@ -146,15 +149,12 @@ For a complete list, click the following sortable link below:
 | **[Alvarez & Marsal](http://www.alvarezandmarsal.com/)** | **[Intern, Global Transaction Tax - San Francisco Summer 2027](https://jobright.ai/jobs/info/6a84892a7b33d72276256947?utm_campaign=1052&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 25 |
 | **[AstraZeneca](https://www.astrazeneca.com)** | **[Finance Interns - LIFT Program (Maryland)](https://jobright.ai/jobs/info/6b10f6973cc7346fb0b2aa18?utm_campaign=1052&utm_source=git)** | Gaithersburg, MD, United States | On Site | Dec 25 |
 | **[BDO USA](https://www.bdo.com/)** | **[Tax Intern, International Tax Services - Summer 2027 (Los Angeles)](https://jobright.ai/jobs/info/6aa08a3ea2266b538d230ff5?utm_campaign=1052&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 25 |
-| **[Department of Finance](https://www.finance-ni.gov.uk)** | **[Tax Audit Intern](https://jobright.ai/jobs/info/6b2e76d7a1c613142a3b1eaa?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
+| **[Department of Finance](https://www.finance-ni.gov.uk)** | **[Tax Audit Intern](https://jobright.ai/jobs/info/6b2e74692b2cc6cccfe741c8?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
 | ↳ | **[FDC Graduate Intern](https://jobright.ai/jobs/info/6b2e73fd253dbcd7bb021723?utm_campaign=1052&utm_source=git)** | Manhattan, NY, United States | On Site | Dec 24 |
-| ↳ | **[Tax Audit Intern](https://jobright.ai/jobs/info/6b2e74692b2cc6cccfe741c8?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
+| ↳ | **[Tax Audit Intern](https://jobright.ai/jobs/info/6b2e76d7a1c613142a3b1eaa?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
 | **[Messer Construction Co.](http://www.messer.com)** | **[Accounting Co-op - Dayton, OH](https://jobright.ai/jobs/info/6ad66d1352aa6152bb6952dc?utm_campaign=1052&utm_source=git)** | Dayton, OH, United States | On Site | Dec 24 |
-| **[Globe Life](https://www.globelifeinsurance.com)** | **[Internal Audit Intern - 2027 Summer Internship](https://jobright.ai/jobs/info/6b2026a4999440b862fdadcd?utm_campaign=1052&utm_source=git)** | McKinney, TX, United States | On Site | Dec 24 |
-| ↳ | **[Investment Intern - 2027 Spring Internship](https://jobright.ai/jobs/info/6b175801de7588c096cb2573?utm_campaign=1052&utm_source=git)** | United States | Remote | Dec 24 |
+| **[Globe Life](https://www.globelifeinsurance.com)** | **[Investment Intern - 2027 Spring Internship](https://jobright.ai/jobs/info/6b175801de7588c096cb2573?utm_campaign=1052&utm_source=git)** | United States | Remote | Dec 24 |
+| ↳ | **[Internal Audit Intern - 2027 Summer Internship](https://jobright.ai/jobs/info/6b2026a4999440b862fdadcd?utm_campaign=1052&utm_source=git)** | McKinney, TX, United States | On Site | Dec 24 |
 | ↳ | **[Investments Intern - 2027 Summer Internship](https://jobright.ai/jobs/info/6b1757f937079c74d55868e1?utm_campaign=1052&utm_source=git)** | McKinney, TX, United States | On Site | Dec 24 |
 | **[Federal Home Loan Bank of Indianapolis (FHLBI)](https://www.fhlbi.com)** | **[Model Risk Intern](https://jobright.ai/jobs/info/6adf8ddec5c64fa3d9cbcde0?utm_campaign=1052&utm_source=git)** | Indianapolis, IN, United States | Hybrid | Dec 24 |
-| ↳ | **[Financial Controls Intern](https://jobright.ai/jobs/info/6adfb3e85dc7953215a41ecb?utm_campaign=1052&utm_source=git)** | Indianapolis, IN, United States | Hybrid | Dec 24 |
-| **[Stanbic Bank Kenya](http://www.cfcstanbicbank.co.ke/)** | **[Corporate & Investment Banking Intern](https://jobright.ai/jobs/info/6b2cf0017dc005e5d7573e64?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
-| **[ACCA Careers](https://jobs.accaglobal.com/)** | **[Intern, Assurance and Accounting](https://jobright.ai/jobs/info/6b2f2b2e4eb7c84abdda92c9?utm_campaign=1052&utm_source=git)** | Sault Ste. Marie, ON, Canada | On Site | Dec 24 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

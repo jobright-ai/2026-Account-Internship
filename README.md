@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Tyson Foods](http://tysonfoods.com)** | **[Corporate Finance Year-round Intern](https://jobright.ai/jobs/info/6b2326681088b4cc18e478d5?utm_campaign=1052&utm_source=git)** | Springdale, AR, United States | On Site | Dec 25 |
 | **[BPM LLP](https://www.bpm.com)** | **[Tax Intern (Winter 2027)- Part Time](https://jobright.ai/jobs/info/6b1c6ab92e69ff207dfbb93a?utm_campaign=1052&utm_source=git)** | San Jose, CA, United States | Hybrid | Dec 25 |
 | ↳ | **[Tax Intern (Winter 2027) - Full Time](https://jobright.ai/jobs/info/6b1c6feb75a7562d0085ceee?utm_campaign=1052&utm_source=git)** | San Jose, CA, United States | Hybrid | Dec 25 |
 | **[Synerga Partners](synergapartners.com)** | **[{Accounting Internship}](https://jobright.ai/jobs/info/6b2ec437a1c613142a3b2471?utm_campaign=1052&utm_source=git)** | Houston, TX, United States | On Site | Dec 25 |
@@ -80,8 +81,8 @@ For a complete list, click the following sortable link below:
 | **[Brigham Young University–Hawaii](http://www.byuh.edu/)** | **[Food Services Data Base Accounting Intern](https://jobright.ai/jobs/info/6b1a10307bf664e5f2a2c9f3?utm_campaign=1052&utm_source=git)** | Hawaii, United States | On Site | Dec 25 |
 | **[Carson Group](https://www.carsongroup.com/)** | **[Finance Intern](https://jobright.ai/jobs/info/6b11cd483e3468f6f3dbb557?utm_campaign=1052&utm_source=git)** | Hagerstown, MD, United States | On Site | Dec 25 |
 | **[Feldco Windows, Siding, Doors and Roofing](http://4feldco.com)** | **[Accounting Intern (Summer 2027)](https://jobright.ai/jobs/info/6b1c0c80c556152b409205b5?utm_campaign=1052&utm_source=git)** | Rosemont, IL, United States | On Site | Dec 25 |
-| **[AAR](http://aarcorp.com)** | **[Accounting Intern](https://jobright.ai/jobs/info/6af5f99879862a378dcef5ab?utm_campaign=1052&utm_source=git)** | Chicago, IL, United States | On Site | Dec 25 |
-| ↳ | **[Accounting Intern](https://jobright.ai/jobs/info/6af5eb67a4a5218a07e81525?utm_campaign=1052&utm_source=git)** | Chicago, IL, United States | On Site | Dec 25 |
+| **[AAR](http://aarcorp.com)** | **[Accounting Intern](https://jobright.ai/jobs/info/6af5eb67a4a5218a07e81525?utm_campaign=1052&utm_source=git)** | Chicago, IL, United States | On Site | Dec 25 |
+| ↳ | **[Accounting Intern](https://jobright.ai/jobs/info/6af5f99879862a378dcef5ab?utm_campaign=1052&utm_source=git)** | Chicago, IL, United States | On Site | Dec 25 |
 | **[Rackspace](https://www.rackspace.com)** | **[Technology (IT) Audit Intern – Internal Audit](https://jobright.ai/jobs/info/6abd8ca18ff3fb9b3bc714b7?utm_campaign=1052&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 25 |
 | **[Leggett & Platt](http://www.leggett.com)** | **[FP&A Intern](https://jobright.ai/jobs/info/6af862e786a9b19681af99b0?utm_campaign=1052&utm_source=git)** | Wilmington, NC, United States | On Site | Dec 25 |
 | **[Teleflex](http://www.teleflex.com)** | **[Tax Intern (Spring & Summer 2027)](https://jobright.ai/jobs/info/6b119bf2ffcc4a68edc4f880?utm_campaign=1052&utm_source=git)** | Wayne, PA, United States | Hybrid | Dec 25 |
@@ -138,10 +139,13 @@ For a complete list, click the following sortable link below:
 | **[Alvarez & Marsal](http://www.alvarezandmarsal.com/)** | **[Intern, Global Transaction Tax - San Francisco Summer 2027](https://jobright.ai/jobs/info/6a84892a7b33d72276256947?utm_campaign=1052&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 25 |
 | **[AstraZeneca](https://www.astrazeneca.com)** | **[Finance Interns - LIFT Program (Maryland)](https://jobright.ai/jobs/info/6b10f6973cc7346fb0b2aa18?utm_campaign=1052&utm_source=git)** | Gaithersburg, MD, United States | On Site | Dec 25 |
 | **[BDO USA](https://www.bdo.com/)** | **[Tax Intern, International Tax Services - Summer 2027 (Los Angeles)](https://jobright.ai/jobs/info/6aa08a3ea2266b538d230ff5?utm_campaign=1052&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 25 |
-| **[Department of Finance](https://www.finance-ni.gov.uk)** | **[Tax Audit Intern](https://jobright.ai/jobs/info/6b2e74692b2cc6cccfe741c8?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
+| **[Department of Finance](https://www.finance-ni.gov.uk)** | **[Tax Audit Intern](https://jobright.ai/jobs/info/6b2e76d7a1c613142a3b1eaa?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
+| ↳ | **[Tax Audit Intern](https://jobright.ai/jobs/info/6b2e74692b2cc6cccfe741c8?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
 | ↳ | **[FDC Graduate Intern](https://jobright.ai/jobs/info/6b2e73fd253dbcd7bb021723?utm_campaign=1052&utm_source=git)** | Manhattan, NY, United States | On Site | Dec 24 |
-| ↳ | **[Tax Audit Intern](https://jobright.ai/jobs/info/6b2e76d7a1c613142a3b1eaa?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
 | **[Messer Construction Co.](http://www.messer.com)** | **[Accounting Co-op - Dayton, OH](https://jobright.ai/jobs/info/6ad66d1352aa6152bb6952dc?utm_campaign=1052&utm_source=git)** | Dayton, OH, United States | On Site | Dec 24 |
+| **[Globe Life](https://www.globelifeinsurance.com)** | **[Internal Audit Intern - 2027 Summer Internship](https://jobright.ai/jobs/info/6b2026a4999440b862fdadcd?utm_campaign=1052&utm_source=git)** | McKinney, TX, United States | On Site | Dec 24 |
+| ↳ | **[Investment Intern - 2027 Spring Internship](https://jobright.ai/jobs/info/6b175801de7588c096cb2573?utm_campaign=1052&utm_source=git)** | United States | Remote | Dec 24 |
+| ↳ | **[Investments Intern - 2027 Summer Internship](https://jobright.ai/jobs/info/6b1757f937079c74d55868e1?utm_campaign=1052&utm_source=git)** | McKinney, TX, United States | On Site | Dec 24 |
 | **[Federal Home Loan Bank of Indianapolis (FHLBI)](https://www.fhlbi.com)** | **[Financial Controls Intern](https://jobright.ai/jobs/info/6adfb3e85dc7953215a41ecb?utm_campaign=1052&utm_source=git)** | Indianapolis, IN, United States | Hybrid | Dec 24 |
 | **[Superior](http://superiorgroup.net)** | **[Finance Internship - Summer 2027](https://jobright.ai/jobs/info/6b05a5a063d280053ef839d7?utm_campaign=1052&utm_source=git)** | Columbus, OH, United States | On Site | Dec 24 |
 | **[The Global Institute for Health and Human Rights](http://www.albany.edu/gihhr/)** | **[2027 Summer Internship Program Opportunity: Department of Tax Administration - ELT-DTA-26001](https://jobright.ai/jobs/info/6b2dc8cf236dc79e96def864?utm_campaign=1052&utm_source=git)** | Fairfax County, VA, United States | On Site | Dec 24 |
@@ -149,12 +153,8 @@ For a complete list, click the following sortable link below:
 | **[MWH](https://mwhconstructors.com)** | **[Finance Intern](https://jobright.ai/jobs/info/6b1b251c8a4d453428b00082?utm_campaign=1052&utm_source=git)** | Broomfield, CO, United States | On Site | Dec 24 |
 | **[Healthpeak Properties, Inc.](https://www.healthpeak.com/)** | **[Summer Analyst - Senior Housing Asset Management](https://jobright.ai/jobs/info/6b1b3644c43107305325550c?utm_campaign=1052&utm_source=git)** | Irvine, CA, United States | On Site | Dec 24 |
 | **[Federal Home Loan Bank of Indianapolis (FHLBI)](https://www.fhlbi.com)** | **[Model Risk Intern](https://jobright.ai/jobs/info/6adf8ddec5c64fa3d9cbcde0?utm_campaign=1052&utm_source=git)** | Indianapolis, IN, United States | Hybrid | Dec 24 |
-| **[Globe Life](https://www.globelifeinsurance.com)** | **[Investments Intern - 2027 Summer Internship](https://jobright.ai/jobs/info/6b1757f937079c74d55868e1?utm_campaign=1052&utm_source=git)** | McKinney, TX, United States | On Site | Dec 24 |
-| ↳ | **[Investment Intern - 2027 Spring Internship](https://jobright.ai/jobs/info/6b175801de7588c096cb2573?utm_campaign=1052&utm_source=git)** | United States | Remote | Dec 24 |
-| ↳ | **[Internal Audit Intern - 2027 Summer Internship](https://jobright.ai/jobs/info/6b2026a4999440b862fdadcd?utm_campaign=1052&utm_source=git)** | McKinney, TX, United States | On Site | Dec 24 |
 | **[Mouser](http://mouser.com)** | **[Accounting Intern](https://jobright.ai/jobs/info/6b1b271a62673928271bc76a?utm_campaign=1052&utm_source=git)** | Mansfield, TX, United States | On Site | Dec 24 |
 | **[Lenovo](https://www.lenovo.com/in/en)** | **[Investment Analyst Intern - Summer 2027](https://jobright.ai/jobs/info/6b2d9ec2c470f06583e49768?utm_campaign=1052&utm_source=git)** | San Jose, CA, United States | On Site | Dec 24 |
-| **[AAR](http://aarcorp.com)** | **[Procurement Intern](https://jobright.ai/jobs/info/6af5f99879862a378dcef5aa?utm_campaign=1052&utm_source=git)** | Chicago, IL, United States | On Site | Dec 24 |
-| ↳ | **[Finance Intern – Trading](https://jobright.ai/jobs/info/6af5f9a479862a378dcef5c5?utm_campaign=1052&utm_source=git)** | Chicago, IL, United States | On Site | Dec 24 |
-| **[BAE Systems](http://www.baesystems.com)** | **[Electronic  Systems Finance Intern III, Summer 2027 (Hybrid)](https://jobright.ai/jobs/info/6a9984f98a8b765bc55f36c3?utm_campaign=1052&utm_source=git)** | New York, NY, United States | Hybrid | Dec 24 |
+| **[AAR](http://aarcorp.com)** | **[Finance Intern – Trading](https://jobright.ai/jobs/info/6af5f9a479862a378dcef5c5?utm_campaign=1052&utm_source=git)** | Chicago, IL, United States | On Site | Dec 24 |
+| ↳ | **[Procurement Intern](https://jobright.ai/jobs/info/6af5f99879862a378dcef5aa?utm_campaign=1052&utm_source=git)** | Chicago, IL, United States | On Site | Dec 24 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

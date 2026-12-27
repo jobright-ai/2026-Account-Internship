@@ -57,11 +57,12 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[The University of Kansas School of Business](http://www.business.ku.edu/)** | **[POOL: RedTire Program Finance Analyst Student Intern](https://jobright.ai/jobs/info/6af943bc9501ee962015e5a0?utm_campaign=1052&utm_source=git)** | Lawrence, KS, United States | On Site | Dec 27 |
 | **[Synerga Partners](synergapartners.com)** | **[<Accounting Internship>](https://jobright.ai/jobs/info/6b30ace1253dbcd7bb0242ca?utm_campaign=1052&utm_source=git)** | Houston, TX, United States | On Site | Dec 26 |
 | **[KeyBank](http://www.key.com/personal/index.jsp?key=com)** | **[2027 KBCM Investment Banking Summer Analyst - Charlotte, NC](https://jobright.ai/jobs/info/6b2aa7030f76006e96e0b87b?utm_campaign=1052&utm_source=git)** | Charlotte, NC, United States | Hybrid | Dec 26 |
 | **[Globe Life](https://www.globelifeinsurance.com)** | **[Investment Intern - 2027 Spring Internship](https://jobright.ai/jobs/info/6b175801de7588c096cb2573?utm_campaign=1052&utm_source=git)** | United States | Remote | Dec 26 |
-| ↳ | **[Internal Audit Intern - 2027 Summer Internship](https://jobright.ai/jobs/info/6b2026a4999440b862fdadcd?utm_campaign=1052&utm_source=git)** | McKinney, TX, United States | On Site | Dec 26 |
 | ↳ | **[Investments Intern - 2027 Summer Internship](https://jobright.ai/jobs/info/6b1757f937079c74d55868e1?utm_campaign=1052&utm_source=git)** | McKinney, TX, United States | On Site | Dec 26 |
+| ↳ | **[Internal Audit Intern - 2027 Summer Internship](https://jobright.ai/jobs/info/6b2026a4999440b862fdadcd?utm_campaign=1052&utm_source=git)** | McKinney, TX, United States | On Site | Dec 26 |
 | **[StepStone Group](https://www.stepstonegroup.com)** | **[2027 Private Debt Summer Senior Associate](https://jobright.ai/jobs/info/6ae4d5cdc3139b475b5b667b?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 26 |
 | **[Farmers National Company](https://www.farmersnational.com/)** | **[Energy Accounting Intern](https://jobright.ai/jobs/info/6b2b14d90f76006e96e0ee42?utm_campaign=1052&utm_source=git)** | Omaha, NE, United States | On Site | Dec 26 |
 | **[PACCAR](http://www.paccar.com/)** | **[Purchasing Accounting Internship - Summer 2027 1](https://jobright.ai/jobs/info/6b13646c19a2251d9057d3c7?utm_campaign=1052&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 26 |
@@ -125,12 +126,12 @@ For a complete list, click the following sortable link below:
 | **[Lazard](http://www.lazard.com)** | **[2028 Summer Analyst - New York Restructuring & Liability Management](https://jobright.ai/jobs/info/6adb963846a8cabdc1ff3b68?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 26 |
 | ↳ | **[2028 Summer Analyst - Minneapolis Industrials & Technology](https://jobright.ai/jobs/info/6adb9639c5c64fa3d9cb0311?utm_campaign=1052&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 26 |
 | **[Transworld Electric](https://twielectric.com)** | **[Accounting Intern](https://jobright.ai/jobs/info/6af5d58bf10ae27369e13eca?utm_campaign=1052&utm_source=git)** | Charleston, SC, United States | On Site | Dec 26 |
-| **[Lazard](http://www.lazard.com)** | **[2028 Summer Analyst - Boston Technology](https://jobright.ai/jobs/info/6adb9638c5c64fa3d9cb030f?utm_campaign=1052&utm_source=git)** | Boston, MA, United States | On Site | Dec 26 |
-| ↳ | **[2028 Summer Analyst - San Francisco Technology](https://jobright.ai/jobs/info/6adb9636389e06bb41ad2cf5?utm_campaign=1052&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 26 |
+| **[Lazard](http://www.lazard.com)** | **[2028 Summer Analyst - San Francisco Technology](https://jobright.ai/jobs/info/6adb9636389e06bb41ad2cf5?utm_campaign=1052&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 26 |
+| ↳ | **[2028 Summer Analyst - Boston Technology](https://jobright.ai/jobs/info/6adb9638c5c64fa3d9cb030f?utm_campaign=1052&utm_source=git)** | Boston, MA, United States | On Site | Dec 26 |
 | **[Guggenheim Partners](http://www.guggenheimpartners.com)** | **[2027 Guggenheim Securities Investment Banking Summer Associate – New York Generalist Program](https://jobright.ai/jobs/info/6a83352b379c304e892f59c0?utm_campaign=1052&utm_source=git)** | New York City, NY, United States | On Site | Dec 26 |
-| **[KWC CPAs](https://www.kwccpa.com/)** | **[Summer Accounting Intern](https://jobright.ai/jobs/info/6ae68f54d7424a2a828ef9fe?utm_campaign=1052&utm_source=git)** | Alexandria, VA, United States | On Site | Dec 26 |
+| **[KWC CPAs](https://www.kwccpa.com/)** | **[Summer Accounting Intern](https://jobright.ai/jobs/info/6ae67f0bfb2cd420ace60b12?utm_campaign=1052&utm_source=git)** | Glen Allen, VA, United States | On Site | Dec 26 |
 | ↳ | **[Tax Season Intern](https://jobright.ai/jobs/info/6b12626816fb26a9adf30a3a?utm_campaign=1052&utm_source=git)** | Alexandria, VA, United States | On Site | Dec 26 |
-| ↳ | **[Summer Accounting Intern](https://jobright.ai/jobs/info/6ae67f0bfb2cd420ace60b12?utm_campaign=1052&utm_source=git)** | Glen Allen, VA, United States | On Site | Dec 26 |
+| ↳ | **[Summer Accounting Intern](https://jobright.ai/jobs/info/6ae68f54d7424a2a828ef9fe?utm_campaign=1052&utm_source=git)** | Alexandria, VA, United States | On Site | Dec 26 |
 | ↳ | **[Tax Season Intern](https://jobright.ai/jobs/info/6ae66e83d45dc30fb7d38ff2?utm_campaign=1052&utm_source=git)** | Glen Allen, VA, United States | On Site | Dec 26 |
 | **[IMA Financial Group, Inc.](http://www.imacorp.com)** | **[Accounting Intern - Summer 2027](https://jobright.ai/jobs/info/6af5d00480054650a5e79154?utm_campaign=1052&utm_source=git)** | Wichita, KS, United States | On Site | Dec 26 |
 | **[ICAP](http://www.icap.com)** | **[Liquidnet Equities Sales & Trading Summer Internship](https://jobright.ai/jobs/info/6af761f6d0eefb7d11b8bd9a?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 26 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Alvarez & Marsal](http://www.alvarezandmarsal.com/)** | **[Intern, Compensation & Benefits Tax](https://jobright.ai/jobs/info/6ad95bd367bec1d0d9c85a6b?utm_campaign=1052&utm_source=git)** | Denver, CO, United States | On Site | Dec 26 |
 | ↳ | **[Intern, Global Transaction Tax - Summer 2027](https://jobright.ai/jobs/info/6a84a5257b33d72276257436?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 26 |
 | **[WD](https://www.westerndigital.com)** | **[Summer 2027 Intern - Financial Analyst - Undergraduate & MBA](https://jobright.ai/jobs/info/6abc43a37119e56191cec5a7?utm_campaign=1052&utm_source=git)** | San Jose, CA, United States | On Site | Dec 26 |
-| **[Blue Benefits Consulting, Inc.](https://bluebenefitsonline.com)** | **[2028 Spring Internship (Tax, Audit, & HC) - All Offices](https://jobright.ai/jobs/info/6b12658716fb26a9adf30c81?utm_campaign=1052&utm_source=git)** | Lexington, KY, United States | On Site | Dec 26 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

@@ -57,12 +57,13 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[BAE Systems](http://www.baesystems.com)** | **[Electronic Systems Finance Intern III - Summer 2027 (Hybrid)](https://jobright.ai/jobs/info/6b0e12ff4ecd54c2a7ecd629?utm_campaign=1052&utm_source=git)** | Fort Wayne, IN, United States | Hybrid | Dec 28 |
+| **[The Global Institute for Health and Human Rights](http://www.albany.edu/gihhr/)** | **[Internship Financial Advising, Austin, TX](https://jobright.ai/jobs/info/6b331e6b76ff64cd1eb53635?utm_campaign=1052&utm_source=git)** | Star, NC, United States | On Site | Dec 28 |
+| **[Quicken Loans](http://www.quickenloans.com/)** | **[Counterparty Risk Management Intern - Summer 2027](https://jobright.ai/jobs/info/6b330d724eb7c84abddb3d1f?utm_campaign=1052&utm_source=git)** | Detroit, MI, United States | On Site | Dec 28 |
 | **[OMERS](http://www.omers.com)** | **[Student, Accounting (Summer 2027, 4 or 8 Months)](https://jobright.ai/jobs/info/6b3304a52b2cc6cccfe7f46d?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 28 |
 | ↳ | **[Student Analyst, Global Multi-Asset Strategies (Summer 2027, 8 Months)](https://jobright.ai/jobs/info/6b33035d253dbcd7bb02ca28?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 28 |
 | ↳ | **[Student Analyst, Total Portfolio Management (Summer 2027, 4 Months)](https://jobright.ai/jobs/info/6b330352253dbcd7bb02ca22?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 28 |
-| ↳ | **[Student, Economic Research (Summer 2027, 8 Months)](https://jobright.ai/jobs/info/6b33034d241a73c892d4e3c0?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 28 |
 | ↳ | **[Student, Investment Operations - Capital Markets Finance (Summer 2027, 4 Months)](https://jobright.ai/jobs/info/6b33034d76ff64cd1eb53067?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 28 |
+| ↳ | **[Student, Economic Research (Summer 2027, 8 Months)](https://jobright.ai/jobs/info/6b33034d241a73c892d4e3c0?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 28 |
 | ↳ | **[Student, Corporate Finance (Summer 2027, 8 Months)](https://jobright.ai/jobs/info/6b33034a2b2cc6cccfe7f407?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 28 |
 | ↳ | **[Student, Pension Accounting and Payroll (Summer 2027, 4 Months)](https://jobright.ai/jobs/info/6b3303494eb7c84abddb3996?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 28 |
 | ↳ | **[Student Analyst, Valuations (Summer 2027, 4 Months)](https://jobright.ai/jobs/info/6b33034776ff64cd1eb53065?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 28 |
@@ -95,8 +96,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[2028 Blackstone Private Equity Infrastructure, Summer Analyst](https://jobright.ai/jobs/info/6b326ccb76ff64cd1eb4c69b?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 28 |
 | ↳ | **[2028 Blackstone Private Equity (BCP), Summer Analyst – New York/ San Francisco](https://jobright.ai/jobs/info/6b326ccd241a73c892d479b0?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 28 |
 | ↳ | **[2027 Blackstone MINT Program (Military Internship)](https://jobright.ai/jobs/info/6b326cf0241a73c892d479c0?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 28 |
-| ↳ | **[2028 Blackstone Real Estate ICS Summer Analyst](https://jobright.ai/jobs/info/6b32763c4eb7c84abddad062?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 28 |
 | ↳ | **[2028 Blackstone Tactical Opportunities, Summer Analyst](https://jobright.ai/jobs/info/6b326ccd253dbcd7bb025fd6?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 28 |
+| ↳ | **[2028 Blackstone Real Estate ICS Summer Analyst](https://jobright.ai/jobs/info/6b32763c4eb7c84abddad062?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 28 |
 | ↳ | **[2028 Blackstone Strategic Partners, Investment Summer Analyst](https://jobright.ai/jobs/info/6b326cd44eb7c84abddace81?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 28 |
 | ↳ | **[2028 Blackstone Real Estate Core+ Summer Analyst](https://jobright.ai/jobs/info/6b32762b2b2cc6cccfe78bd6?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 28 |
 | **[Blue Cross Blue Shield of Massachusetts](https://www.bluecrossma.org)** | **[Student Intern- Actuary](https://jobright.ai/jobs/info/6b32938e253dbcd7bb02a4e9?utm_campaign=1052&utm_source=git)** | Boston, MA, United States | On Site | Dec 28 |
@@ -126,8 +127,8 @@ For a complete list, click the following sortable link below:
 | **[Hyatt](http://www.hyatt.com/)** | **[Summer 2027 - Finance Corporate Internship Program](https://jobright.ai/jobs/info/6aa52cba2ed333b4ea5c5e3e?utm_campaign=1052&utm_source=git)** | United States | Remote | Dec 28 |
 | **[Ankura](https://ankura.com)** | **[University Intern, Disputes & Economics - Healthcare and Life Sciences](https://jobright.ai/jobs/info/6aa38a7b626f9945308b1648?utm_campaign=1052&utm_source=git)** | Chicago, IL, United States | On Site | Dec 28 |
 | **[Lazard](http://www.lazard.com)** | **[2028 Summer Analyst - New York Capital Solutions](https://jobright.ai/jobs/info/6adb9635c5c64fa3d9cb030e?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 28 |
-| **[KWC CPAs](https://www.kwccpa.com/)** | **[Tax Season Intern](https://jobright.ai/jobs/info/6b12626816fb26a9adf30a3a?utm_campaign=1052&utm_source=git)** | Alexandria, VA, United States | On Site | Dec 28 |
-| ↳ | **[Tax Season Intern](https://jobright.ai/jobs/info/6ae66e83d45dc30fb7d38ff2?utm_campaign=1052&utm_source=git)** | Glen Allen, VA, United States | On Site | Dec 28 |
+| **[KWC CPAs](https://www.kwccpa.com/)** | **[Tax Season Intern](https://jobright.ai/jobs/info/6ae66e83d45dc30fb7d38ff2?utm_campaign=1052&utm_source=git)** | Glen Allen, VA, United States | On Site | Dec 28 |
+| ↳ | **[Tax Season Intern](https://jobright.ai/jobs/info/6b12626816fb26a9adf30a3a?utm_campaign=1052&utm_source=git)** | Alexandria, VA, United States | On Site | Dec 28 |
 | **[ETS](http://www.ets.org)** | **[Internship Program - Finance (FP&A)](https://jobright.ai/jobs/info/6b323a9a76ff64cd1eb4c212?utm_campaign=1052&utm_source=git)** | United States | Remote | Dec 28 |
 | **[Carr, Riggs & Ingram](https://www.cricpa.com/)** | **[Audit Intern - Summer 2028 (Atlanta, GA)](https://jobright.ai/jobs/info/6a88ad43cde3717f9e9b680e?utm_campaign=1052&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 28 |
 | **[Applied Technical Services, LLC](http://www.atslab.com)** | **[Summer Internship - Accounting (58866)](https://jobright.ai/jobs/info/6b32225d4eb7c84abddac91b?utm_campaign=1052&utm_source=git)** | Marietta, GA, United States | On Site | Dec 28 |
@@ -148,13 +149,12 @@ For a complete list, click the following sortable link below:
 | **[We Energies](https://www.we-energies.com)** | **[Intern - Property Accounting](https://jobright.ai/jobs/info/6b32c9cd76ff64cd1eb51e5a?utm_campaign=1052&utm_source=git)** | Milwaukee, WI, United States | Hybrid | Dec 27 |
 | **[UPS](http://www.ups.com)** | **[2027 Summer BaSE Finance Intern](https://jobright.ai/jobs/info/6b325ef4253dbcd7bb025e29?utm_campaign=1052&utm_source=git)** | United States | On Site | Dec 27 |
 | **[Rocket](https://www.rocketcompanies.com)** | **[Counterparty Risk Management Intern - Summer 2027](https://jobright.ai/jobs/info/6b3301bf76ff64cd1eb53016?utm_campaign=1052&utm_source=git)** | Detroit, MI, United States | On Site | Dec 27 |
-| **[Quicken Loans](http://www.quickenloans.com/)** | **[Counterparty Risk Management Intern - Summer 2027](https://jobright.ai/jobs/info/6b330d724eb7c84abddb3d1f?utm_campaign=1052&utm_source=git)** | Detroit, MI, United States | On Site | Dec 27 |
 | **[Pyramid Management Group](http://pyramidmg.com)** | **[Summer Real Estate Internship Program - Accounting](https://jobright.ai/jobs/info/6b331a74a1c613142a3bd5d5?utm_campaign=1052&utm_source=git)** | Syracuse, NY, United States | On Site | Dec 27 |
-| **[CareSource](https://www.caresource.com/)** | **[2027 Summer Internship Program - Finance and Business Analytics Intern](https://jobright.ai/jobs/info/6b3287f3a1c613142a3b819b?utm_campaign=1052&utm_source=git)** | United States | Remote | Dec 27 |
-| ↳ | **[2027 Summer Internship Program - Internal Audit](https://jobright.ai/jobs/info/6b3268144eb7c84abddacdf1?utm_campaign=1052&utm_source=git)** | United States | Remote | Dec 27 |
+| **[Manulife](http://www.manulife.com/)** | **[Summer Intern 2027 – General Account Investments Business Architecture](https://jobright.ai/jobs/info/6b33251e76ff64cd1eb53784?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 27 |
+| **[CareSource](https://www.caresource.com/)** | **[2027 Summer Internship Program - Internal Audit](https://jobright.ai/jobs/info/6b3268144eb7c84abddacdf1?utm_campaign=1052&utm_source=git)** | United States | Remote | Dec 27 |
+| ↳ | **[2027 Summer Internship Program - Finance and Business Analytics Intern](https://jobright.ai/jobs/info/6b3287f3a1c613142a3b819b?utm_campaign=1052&utm_source=git)** | United States | Remote | Dec 27 |
 | **[C&S Wholesale Grocers](http://www.cswg.com)** | **[Finance/Accounting Intern - Summer 2027](https://jobright.ai/jobs/info/6b32175b4eb7c84abddac819?utm_campaign=1052&utm_source=git)** | Brattleboro, VT, United States | Hybrid | Dec 27 |
 | ↳ | **[Finance/Accounting Intern - Summer 2027](https://jobright.ai/jobs/info/6b32174d241a73c892d47375?utm_campaign=1052&utm_source=git)** | Keene, NH, United States | Hybrid | Dec 27 |
 | **[Blue Cross Blue Shield of Arizona](https://www.azblue.com)** | **[Actuarial Intern - Hybrid](https://jobright.ai/jobs/info/6b3301ce241a73c892d4e341?utm_campaign=1052&utm_source=git)** | Phoenix, AZ, United States | Hybrid | Dec 27 |
 | **[Blackstone](http://blackstone.com)** | **[2028 Blackstone Credit & Insurance Summer Analyst](https://jobright.ai/jobs/info/6b329856a1c613142a3baef9?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 27 |
-| **[BMO](http://www.bmo.com)** | **[Actuarial Analyst, Pricing, Summer 2027 (Co-op/Internship) - 4 months](https://jobright.ai/jobs/info/6b3219912b2cc6cccfe7833b?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

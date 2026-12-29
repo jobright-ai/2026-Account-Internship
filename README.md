@@ -57,10 +57,12 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Allegheny College](http://www.allegheny.edu/)** | **[Financial Aid Intern](https://jobright.ai/jobs/info/6b16f0eee00bdd2555939c6f?utm_campaign=1052&utm_source=git)** | Meadville, PA, United States | On Site | Dec 29 |
+| **[Princeton University Investment Company](http://princo.princeton.edu)** | **[2027 Investment Summer Associate](https://jobright.ai/jobs/info/6b3376b529124bfbce9ba2fb?utm_campaign=1052&utm_source=git)** | Princeton, NJ, United States | On Site | Dec 29 |
 | **[Lewoint](https://www.linkedin.com/company/90866709)** | **[Finance Intern-](https://jobright.ai/jobs/info/6b33994e266ae79a6dd801a7?utm_campaign=1052&utm_source=git)** | Irvine, CA, United States | On Site | Dec 29 |
 | **[RBC](https://www.rbc.com)** | **[2027 Capital Markets, Global Investment Banking Summer Associate (MBA, Co-op)](https://jobright.ai/jobs/info/6b16c5959f42096f7bd8ed49?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 29 |
-| ↳ | **[2027 Capital Markets, Global Energy Investment Banking Summer Analyst (4 Months, Engineering & Geoscience)](https://jobright.ai/jobs/info/6b16c58f6bbb371406baa26f?utm_campaign=1052&utm_source=git)** | Calgary, AB, Canada | On Site | Dec 29 |
-| **[Princeton University Investment Company](http://princo.princeton.edu)** | **[2027 Investment Summer Associate](https://jobright.ai/jobs/info/6b3376b529124bfbce9ba2fb?utm_campaign=1052&utm_source=git)** | Princeton, NJ, United States | On Site | Dec 29 |
+| **[Baylor Scott & White Health](https://www.bswhealth.com/)** | **[Finance Intern](https://jobright.ai/jobs/info/6b32edd64eb7c84abddb340b?utm_campaign=1052&utm_source=git)** | Plano, TX, United States | On Site | Dec 29 |
+| **[RBC](https://www.rbc.com)** | **[2027 Capital Markets, Global Energy Investment Banking Summer Analyst (4 Months, Engineering & Geoscience)](https://jobright.ai/jobs/info/6b16c58f6bbb371406baa26f?utm_campaign=1052&utm_source=git)** | Calgary, AB, Canada | On Site | Dec 29 |
 | **[McLane Company, Inc.](https://www.mclaneco.com/)** | **[Commercial Finance Intern I (Summer 2027)](https://jobright.ai/jobs/info/6b1a1fe6509662e9fafe0c3d?utm_campaign=1052&utm_source=git)** | Temple, TX, United States | On Site | Dec 29 |
 | **[TAIRC](https://www.tairc.com/)** | **[Finance & Compliance Manager](https://jobright.ai/jobs/info/6b3380d87705faf5cbe8a7b1?utm_campaign=1052&utm_source=git)** | Indiana, United States | Remote | Dec 29 |
 | **[BioMed Realty](http://www.biomedrealty.com)** | **[Internship - Finance, General, San Diego (Summer 2027)](https://jobright.ai/jobs/info/6b172457b9f85466568f39a9?utm_campaign=1052&utm_source=git)** | San Diego, CA, United States | On Site | Dec 29 |
@@ -75,20 +77,20 @@ For a complete list, click the following sortable link below:
 | **[BDO USA](https://www.bdo.com/)** | **[Tax Intern, Transfer Pricing - Summer 2027 (Dallas)](https://jobright.ai/jobs/info/6a97929ea702dd5c731519a5?utm_campaign=1052&utm_source=git)** | Dallas, TX, United States | On Site | Dec 29 |
 | **[Moxell](https://www.linkedin.com/company/31184082)** | **[Finance Internship](https://jobright.ai/jobs/info/6b33714f8c97ce6de297572b?utm_campaign=1052&utm_source=git)** | Madison, WI, United States | On Site | Dec 29 |
 | **[Blue Cross Blue Shield of Arizona](https://www.azblue.com)** | **[Actuarial Intern - Hybrid](https://jobright.ai/jobs/info/6b3301ce241a73c892d4e341?utm_campaign=1052&utm_source=git)** | Phoenix, AZ, United States | Hybrid | Dec 28 |
-| **[SingerLewak LLP](http://singerlewak.com)** | **[Tax Intern](https://jobright.ai/jobs/info/6ada97b93a69033df225ac2f?utm_campaign=1052&utm_source=git)** | Oxnard, CA, United States | Hybrid | Dec 28 |
-| ↳ | **[Tax Intern](https://jobright.ai/jobs/info/6b32f0fb76ff64cd1eb52bd6?utm_campaign=1052&utm_source=git)** | Los Angeles, CA, United States | Hybrid | Dec 28 |
-| **[Valley Bank](https://www.valley.com)** | **[Intern - Credit Risk](https://jobright.ai/jobs/info/6b258235095adb9185285a7b?utm_campaign=1052&utm_source=git)** | Tampa, Florida, United States | On Site | Dec 28 |
-| ↳ | **[Intern - Credit Risk](https://jobright.ai/jobs/info/6b32ee7e4eb7c84abddb3420?utm_campaign=1052&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 28 |
-| ↳ | **[Intern - Credit Risk](https://jobright.ai/jobs/info/6b25822a8c05d77f41265aca?utm_campaign=1052&utm_source=git)** | Orlando, FL, United States | On Site | Dec 28 |
+| **[SingerLewak LLP](http://singerlewak.com)** | **[Tax Intern](https://jobright.ai/jobs/info/6b32f0fb76ff64cd1eb52bd6?utm_campaign=1052&utm_source=git)** | Los Angeles, CA, United States | Hybrid | Dec 28 |
+| ↳ | **[Tax Intern](https://jobright.ai/jobs/info/6ada97b93a69033df225ac2f?utm_campaign=1052&utm_source=git)** | Oxnard, CA, United States | Hybrid | Dec 28 |
+| **[Valley Bank](https://www.valley.com)** | **[Intern - Credit Risk](https://jobright.ai/jobs/info/6b25822a8c05d77f41265aca?utm_campaign=1052&utm_source=git)** | Orlando, FL, United States | On Site | Dec 28 |
+| ↳ | **[Intern - Credit Risk](https://jobright.ai/jobs/info/6b258235095adb9185285a7b?utm_campaign=1052&utm_source=git)** | Tampa, Florida, United States | On Site | Dec 28 |
 | ↳ | **[Intern - Credit Risk](https://jobright.ai/jobs/info/6b2582518c05d77f41265af3?utm_campaign=1052&utm_source=git)** | Jericho, NY, United States | On Site | Dec 28 |
 | ↳ | **[Intern - Credit Risk](https://jobright.ai/jobs/info/6b25823d8c05d77f41265adb?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 28 |
+| ↳ | **[Intern - Credit Risk](https://jobright.ai/jobs/info/6b32ee7e4eb7c84abddb3420?utm_campaign=1052&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 28 |
 | **[The Global Institute for Health and Human Rights](http://www.albany.edu/gihhr/)** | **[Internship Financial Advising, Austin, TX](https://jobright.ai/jobs/info/6b331e6b76ff64cd1eb53635?utm_campaign=1052&utm_source=git)** | Star, NC, United States | On Site | Dec 28 |
 | **[Quicken Loans](http://www.quickenloans.com/)** | **[Counterparty Risk Management Intern - Summer 2027](https://jobright.ai/jobs/info/6b330d724eb7c84abddb3d1f?utm_campaign=1052&utm_source=git)** | Detroit, MI, United States | On Site | Dec 28 |
 | **[OMERS](http://www.omers.com)** | **[Student, Accounting (Summer 2027, 4 or 8 Months)](https://jobright.ai/jobs/info/6b3304a52b2cc6cccfe7f46d?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 28 |
 | ↳ | **[Student Analyst, Global Multi-Asset Strategies (Summer 2027, 8 Months)](https://jobright.ai/jobs/info/6b33035d253dbcd7bb02ca28?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 28 |
 | ↳ | **[Student Analyst, Total Portfolio Management (Summer 2027, 4 Months)](https://jobright.ai/jobs/info/6b330352253dbcd7bb02ca22?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 28 |
-| ↳ | **[Student, Economic Research (Summer 2027, 8 Months)](https://jobright.ai/jobs/info/6b33034d241a73c892d4e3c0?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 28 |
 | ↳ | **[Student, Investment Operations - Capital Markets Finance (Summer 2027, 4 Months)](https://jobright.ai/jobs/info/6b33034d76ff64cd1eb53067?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 28 |
+| ↳ | **[Student, Economic Research (Summer 2027, 8 Months)](https://jobright.ai/jobs/info/6b33034d241a73c892d4e3c0?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 28 |
 | ↳ | **[Student, Corporate Finance (Summer 2027, 8 Months)](https://jobright.ai/jobs/info/6b33034a2b2cc6cccfe7f407?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 28 |
 | ↳ | **[Student, Pension Accounting and Payroll (Summer 2027, 4 Months)](https://jobright.ai/jobs/info/6b3303494eb7c84abddb3996?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 28 |
 | ↳ | **[Student Analyst, Valuations (Summer 2027, 4 Months)](https://jobright.ai/jobs/info/6b33034776ff64cd1eb53065?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 28 |
@@ -125,9 +127,9 @@ For a complete list, click the following sortable link below:
 | ↳ | **[2028 Blackstone Strategic Partners, Investment Summer Analyst](https://jobright.ai/jobs/info/6b326cd44eb7c84abddace81?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 28 |
 | ↳ | **[2028 Blackstone Real Estate Core+ Summer Analyst](https://jobright.ai/jobs/info/6b32762b2b2cc6cccfe78bd6?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 28 |
 | **[Blue Cross Blue Shield of Massachusetts](https://www.bluecrossma.org)** | **[Student Intern- Actuary](https://jobright.ai/jobs/info/6b32938e253dbcd7bb02a4e9?utm_campaign=1052&utm_source=git)** | Boston, MA, United States | On Site | Dec 28 |
-| **[Withum](http://www.withum.com)** | **[Tax Spring Internship 2027](https://jobright.ai/jobs/info/6afb1e457f9ead6668e9e63a?utm_campaign=1052&utm_source=git)** | Princeton, NJ, United States | On Site | Dec 28 |
+| **[Withum](http://www.withum.com)** | **[Tax Spring Internship 2027](https://jobright.ai/jobs/info/6a8293881081a745e970aec2?utm_campaign=1052&utm_source=git)** | Princeton, NJ, United States | On Site | Dec 28 |
+| ↳ | **[Tax Spring Internship 2027](https://jobright.ai/jobs/info/6afb1e457f9ead6668e9e63a?utm_campaign=1052&utm_source=git)** | Princeton, NJ, United States | On Site | Dec 28 |
 | ↳ | **[Tax Summer Internship 2027](https://jobright.ai/jobs/info/6afb1e767f9ead6668e9e677?utm_campaign=1052&utm_source=git)** | Princeton, NJ, United States | On Site | Dec 28 |
-| ↳ | **[Tax Spring Internship 2027](https://jobright.ai/jobs/info/6a8293881081a745e970aec2?utm_campaign=1052&utm_source=git)** | Princeton, NJ, United States | On Site | Dec 28 |
 | **[Ashley Global Retail](https://www.ashleyfurniture.com/)** | **[Accounting Intern](https://jobright.ai/jobs/info/6b32973c253dbcd7bb02a728?utm_campaign=1052&utm_source=git)** | Arcadia, WI, United States | On Site | Dec 28 |
 | **[Withum](http://www.withum.com)** | **[Audit Spring Internship 2027](https://jobright.ai/jobs/info/6a8293691081a745e970aeb8?utm_campaign=1052&utm_source=git)** | Princeton, NJ, United States | On Site | Dec 28 |
 | **[Kuvare Holdings](http://kuvare.com/)** | **[Investment Operations Intern](https://jobright.ai/jobs/info/6b32987f76ff64cd1eb50d53?utm_campaign=1052&utm_source=git)** | Rosemont, IL 60018, United States | On Site | Dec 28 |
@@ -138,7 +140,6 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Intern, Asset Management](https://jobright.ai/jobs/info/6b3284874eb7c84abddad9d3?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 28 |
 | ↳ | **[Intern, Energy Trading Analyst](https://jobright.ai/jobs/info/6b3284782b2cc6cccfe79592?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 28 |
 | **[Ashley Furniture Industries](https://www.ashleyfurnitureindustriesllc.com)** | **[Accounting Intern](https://jobright.ai/jobs/info/6b3295362b2cc6cccfe7d02b?utm_campaign=1052&utm_source=git)** | Arcadia, WI, United States | On Site | Dec 28 |
-| **[Baylor Scott & White Health](https://www.bswhealth.com/)** | **[Finance Intern](https://jobright.ai/jobs/info/6b32edd64eb7c84abddb340b?utm_campaign=1052&utm_source=git)** | Plano, TX, United States | On Site | Dec 28 |
 | **[Coalition, Inc.](https://www.coalitioninc.com)** | **[Actuarial Analyst Intern](https://jobright.ai/jobs/info/6b3289382b2cc6cccfe7aa72?utm_campaign=1052&utm_source=git)** | Canada | On Site | Dec 28 |
 | **[Brevan Howard](http://www.brevanhoward.com)** | **[2027 Summer Internship Program – Systematic Execution Research, New York](https://jobright.ai/jobs/info/6aa3788bcb2e99857c2703e9?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 28 |
 | **[Diversified Energy Company](https://www.div.energy/)** | **[2027 Summer Intern- Finance](https://jobright.ai/jobs/info/6ad2db25f04335fc70ed7e2f?utm_campaign=1052&utm_source=git)** | Birmingham, AL, United States | On Site | Dec 28 |
@@ -152,9 +153,8 @@ For a complete list, click the following sortable link below:
 | **[Hyatt](http://www.hyatt.com/)** | **[Summer 2027 - Finance Corporate Internship Program](https://jobright.ai/jobs/info/6aa52cba2ed333b4ea5c5e3e?utm_campaign=1052&utm_source=git)** | United States | Remote | Dec 28 |
 | **[Ankura](https://ankura.com)** | **[University Intern, Disputes & Economics - Healthcare and Life Sciences](https://jobright.ai/jobs/info/6aa38a7b626f9945308b1648?utm_campaign=1052&utm_source=git)** | Chicago, IL, United States | On Site | Dec 28 |
 | **[Lazard](http://www.lazard.com)** | **[2028 Summer Analyst - New York Capital Solutions](https://jobright.ai/jobs/info/6adb9635c5c64fa3d9cb030e?utm_campaign=1052&utm_source=git)** | New York, NY, United States | On Site | Dec 28 |
-| **[KWC CPAs](https://www.kwccpa.com/)** | **[Tax Season Intern](https://jobright.ai/jobs/info/6b12626816fb26a9adf30a3a?utm_campaign=1052&utm_source=git)** | Alexandria, VA, United States | On Site | Dec 28 |
-| ↳ | **[Tax Season Intern](https://jobright.ai/jobs/info/6ae66e83d45dc30fb7d38ff2?utm_campaign=1052&utm_source=git)** | Glen Allen, VA, United States | On Site | Dec 28 |
+| **[KWC CPAs](https://www.kwccpa.com/)** | **[Tax Season Intern](https://jobright.ai/jobs/info/6ae66e83d45dc30fb7d38ff2?utm_campaign=1052&utm_source=git)** | Glen Allen, VA, United States | On Site | Dec 28 |
+| ↳ | **[Tax Season Intern](https://jobright.ai/jobs/info/6b12626816fb26a9adf30a3a?utm_campaign=1052&utm_source=git)** | Alexandria, VA, United States | On Site | Dec 28 |
 | **[ETS](http://www.ets.org)** | **[Internship Program - Finance (FP&A)](https://jobright.ai/jobs/info/6b323a9a76ff64cd1eb4c212?utm_campaign=1052&utm_source=git)** | United States | Remote | Dec 28 |
 | **[Carr, Riggs & Ingram](https://www.cricpa.com/)** | **[Audit Intern - Summer 2028 (Atlanta, GA)](https://jobright.ai/jobs/info/6a88ad43cde3717f9e9b680e?utm_campaign=1052&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 28 |
-| **[Applied Technical Services, LLC](http://www.atslab.com)** | **[Summer Internship - Accounting (58866)](https://jobright.ai/jobs/info/6b32225d4eb7c84abddac91b?utm_campaign=1052&utm_source=git)** | Marietta, GA, United States | On Site | Dec 28 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

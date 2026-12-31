@@ -58,8 +58,8 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[Stripe](https://stripe.com)** | **[Finance & Strategy Intern](https://jobright.ai/jobs/info/6b242443426e36520832439c?utm_campaign=1052&utm_source=git)** | San Francisco, California, United States | Hybrid | Dec 31 |
-| **[Future Mode](https://www.linkedin.com/company/80148032)** | **[Investment and Risk Management Intern](https://jobright.ai/jobs/info/6b36b7d44d43cd23618cf08f?utm_campaign=1052&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 31 |
 | **[Stratagem One](stratagemone.com)** | **[Accounting Internship](https://jobright.ai/jobs/info/6b36b75c4d43cd23618cf06f?utm_campaign=1052&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 31 |
+| **[Merchants Distributors, LLC](https://www.mdi.com)** | **[Accounting Intern](https://jobright.ai/jobs/info/6b36c8806887318a209d176c?utm_campaign=1052&utm_source=git)** | Hickory, NC, United States | On Site | Dec 31 |
 | **[New York State Insurance Fund (NYSIF)](https://ww3.nysif.com/)** | **[Finance Intern](https://jobright.ai/jobs/info/6b36ab5e6887318a209d0fbf?utm_campaign=1052&utm_source=git)** | Albany, NY, United States | Hybrid | Dec 31 |
 | ↳ | **[Underwriting Intern](https://jobright.ai/jobs/info/6b36ab502b2a00ec06fcd50f?utm_campaign=1052&utm_source=git)** | Rochester, NY, United States | Hybrid | Dec 31 |
 | ↳ | **[Investment Accounting Finance Intern](https://jobright.ai/jobs/info/6b36ab46dc2f7ffbf87d8c03?utm_campaign=1052&utm_source=git)** | Albany, NY, United States | Hybrid | Dec 31 |
@@ -71,6 +71,7 @@ For a complete list, click the following sortable link below:
 | **[CLA (CliftonLarsonAllen)](http://www.claconnect.com)** | **[Tax and Audit Intern - Winter 2028 - Akron/Canton, OH](https://jobright.ai/jobs/info/6b18397a2577beec1bc14a96?utm_campaign=1052&utm_source=git)** | Akron, OH, United States | On Site | Dec 31 |
 | **[Kaiser Permanente](https://healthy.kaiserpermanente.org)** | **[Actuarial Services Bachelor's Intern](https://jobright.ai/jobs/info/6b2097cab85f755e2216f845?utm_campaign=1052&utm_source=git)** | Renton, Washington, United States | Hybrid | Dec 31 |
 | ↳ | **[Actuarial Services Bachelor's Intern](https://jobright.ai/jobs/info/6b1b3487cff1146cbfb4a95e?utm_campaign=1052&utm_source=git)** | Maryland, United States | Hybrid | Dec 31 |
+| **[American Modern Insurance Group](https://www.amig.com/)** | **[Insurance Risk Management Intern](https://jobright.ai/jobs/info/6b1ae9fc4bab701e690c98b0?utm_campaign=1052&utm_source=git)** | Amelia, OH, United States | Hybrid | Dec 31 |
 | **[Myers & Stauffer](https://myersandstauffer.com/)** | **[Accounting Intern - Tallahassee, FL (Summer 2027)](https://jobright.ai/jobs/info/6a8c9e7ed34f700f87fd1a0b?utm_campaign=1052&utm_source=git)** | Tallahassee, FL, United States | On Site | Dec 31 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Analyst Intern, Deal Transformation & Post Merger Integration - Summer 2027 - Multiple Locations](https://jobright.ai/jobs/info/6b369a00dc2f7ffbf87d8723?utm_campaign=1052&utm_source=git)** | Calgary, AB, Canada | Hybrid | Dec 31 |
 | ↳ | **[Analyst Intern, Corporate Finance - Summer 2027 - Multiple Locations](https://jobright.ai/jobs/info/6b369850dc2f7ffbf87d86a2?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 31 |
@@ -148,13 +149,12 @@ For a complete list, click the following sortable link below:
 | **[Wipfli](http://www.wipfli.com)** | **[Audit Internship - Spring 2028](https://jobright.ai/jobs/info/6b36366ad5e448a481eb7213?utm_campaign=1052&utm_source=git)** | Eau Claire, WI, United States | On Site | Dec 31 |
 | **[Plante Moran](http://www.plantemoran.com)** | **[2028 International Tax Services Intern](https://jobright.ai/jobs/info/6a8c47a11d96e6541c8bfd9d?utm_campaign=1052&utm_source=git)** | Chicago, Illinois, United States | On Site | Dec 31 |
 | **[Ontario Energy Board](https://oeb.ca)** | **[Co-op Student, Finance](https://jobright.ai/jobs/info/6b1a161a7404ccda68b5d726?utm_campaign=1052&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 31 |
-| **[McCormick & Company](http://www.mccormickcorporation.com)** | **[Finance Intern](https://jobright.ai/jobs/info/6afef2b297dcc4fc8dca78c7?utm_campaign=1052&utm_source=git)** | Hunt Valley, MD, United States | On Site | Dec 31 |
-| ↳ | **[Finance Intern Job Details / McCormick & Company](https://jobright.ai/jobs/info/6ae61de477c09cb3bd4b5208?utm_campaign=1052&utm_source=git)** | Hunt Valley, MD, United States | On Site | Dec 31 |
+| **[McCormick & Company](http://www.mccormickcorporation.com)** | **[Finance Intern Job Details / McCormick & Company](https://jobright.ai/jobs/info/6ae61de477c09cb3bd4b5208?utm_campaign=1052&utm_source=git)** | Hunt Valley, MD, United States | On Site | Dec 31 |
+| ↳ | **[Finance Intern](https://jobright.ai/jobs/info/6af8582786a9b19681af8aac?utm_campaign=1052&utm_source=git)** | Hunt Valley, MD, United States | On Site | Dec 31 |
+| ↳ | **[Finance Intern](https://jobright.ai/jobs/info/6afef2b297dcc4fc8dca78c7?utm_campaign=1052&utm_source=git)** | Hunt Valley, MD, United States | On Site | Dec 31 |
 | ↳ | **[Finance Intern](https://jobright.ai/jobs/info/6af382d97c81de7a524c05ab?utm_campaign=1052&utm_source=git)** | Hunt Valley, MD, United States | On Site | Dec 31 |
 | ↳ | **[Finance Intern Job Details / McCormick & Company](https://jobright.ai/jobs/info/6aa826e982e82a31997c42c7?utm_campaign=1052&utm_source=git)** | Hunt Valley, MD, United States | On Site | Dec 31 |
-| ↳ | **[Finance Intern](https://jobright.ai/jobs/info/6af8582786a9b19681af8aac?utm_campaign=1052&utm_source=git)** | Hunt Valley, MD, United States | On Site | Dec 31 |
 | **[Carr, Riggs & Ingram](https://www.cricpa.com/)** | **[Audit Intern - Fall 2027 (Colorado Springs, CO)](https://jobright.ai/jobs/info/6afc82397df9c4ceafeba90f?utm_campaign=1052&utm_source=git)** | Colorado Springs, CO, United States | On Site | Dec 31 |
 | **[Wipfli](http://www.wipfli.com)** | **[Audit Internship - Summer 2028](https://jobright.ai/jobs/info/6b1828ab37079c74d558a9c9?utm_campaign=1052&utm_source=git)** | Clayton, MO, United States | On Site | Dec 31 |
 | **[Hyster-Yale Materials Handling](http://www.hyster-yale.com)** | **[2027 Summer Accounting Intern](https://jobright.ai/jobs/info/6b1adf48c431073053252662?utm_campaign=1052&utm_source=git)** | Greenville, NC, United States | On Site | Dec 31 |
-| **[Advisors Excel](http://advisorsexcel.com)** | **[Accounting Intern](https://jobright.ai/jobs/info/6afc880a3786d28f21459dcc?utm_campaign=1052&utm_source=git)** | Topeka, KS, United States | On Site | Dec 31 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
